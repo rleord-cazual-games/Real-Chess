@@ -1,0 +1,355 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_boot.unity
+    guid: 6eb252db878f2524492774ad7f9bbbc6
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_common.unity
+    guid: 059ca3d0461d39e41864324584700ea8
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_game.unity
+    guid: 6f257a5058fe04c4caa98905b7d33e24
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_vendor.unity
+    guid: 234f35ab959873646b633f443ee49996
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_tracks.unity
+    guid: aee347209e60ad14bab39943c9e015c5
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_sprites.unity
+    guid: 522edceee7cf1b24ab2e50130138f8ac
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_missions.unity
+    guid: b0d9d39b55f40cc4497d9513ed1311b6
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_eggmanBoss.unity
+    guid: be8ae376a2133ff438316e2791cc24d7
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_daily_login_bonuses.unity
+    guid: c98a6810d18ab0a409a29ef496f12324
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_prizes.unity
+    guid: 925c3c8e0304b8a449611a9272e15967
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/s_gui.unity
+    guid: 2838935008e6e6f45a2fe6e320d237b6
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_achievements.unity
+    guid: 3a93a6a8790eaf049b627d43b36350b2
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_additional_licenses.unity
+    guid: 8a2350353f1d78844aad200677bfa1f6
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_characterselect.unity
+    guid: 4c5fee12dc8d35b4faacd7137f5cbc91
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_credits.unity
+    guid: 678757e54a3cab249bb24eec746456c5
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_debug.unity
+    guid: d407ce5b73e8e0a4cb22d6588cda7026
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_debug_abilities.unity
+    guid: 9b7bebf50f4f00c45a04cd3dfd73203d
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_debug_popups.unity
+    guid: 61c247f602f45ab45929ce357a9a7faa
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_events.unity
+    guid: a877cfc2180f4364eb38137192433163
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_Events_Info.unity
+    guid: f9457406016841947a6e9784241dc69e
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_inbox.unity
+    guid: 62b6681d376e2534595755abc0b405bd
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_landing.unity
+    guid: 49eef2e65c9613141bdb87661b944217
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_leaderboards.unity
+    guid: 974dad96b8bab2b43922ff484abc8345
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_mission_prize.unity
+    guid: 2aafb977fa2998242b536d1263d79765
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_pause.unity
+    guid: 8de82c12221ea0f4faf48fef7834a73c
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_progressLadder.unity
+    guid: f53d4c144a6c9314ba651a7e058642b0
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_results.unity
+    guid: 70bb824d7d986294d8162962325644cf
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_ringstore.unity
+    guid: 378dc11e1aa0d334a8956b9756817310
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_settings.unity
+    guid: 1a6bc4cb2fcd9104ab1a5ba4421edf91
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_splash.unity
+    guid: c3799d37590b6c248b6e3d56999034b4
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_sprite_drop.unity
+    guid: cfef19a17f5073645a507ee303730148
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_sprite_select.unity
+    guid: e440d64df4bb25d4aa5ceb5b7970af33
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_account_changed.unity
+    guid: 50cbd460b9cf29f4597ad6c02fd3eba1
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_account_found.unity
+    guid: 3d1ea8c7a4a4fdc45a6d52afbfa1f72b
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_ad_dismiss.unity
+    guid: e424a78542dab384cbda344965cd91f0
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_bundle_upsell.unity
+    guid: bcc0f4e8a9caf0f468093327e184bd2f
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_change_name.unity
+    guid: 90b53ad1a6e18424ea6ea93a0814aa20
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_character_locked_info.unity
+    guid: 7b4003dbdcbcc524482b29ac4ed05b48
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_character_select_info.unity
+    guid: aac03daa3d3eed3489d18c01ee558a81
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_cloud_conflict.unity
+    guid: eeb80776df00e8549858529af96389f6
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_currency_shortfall.unity
+    guid: c43e354d45b8294418db6033d2c591fa
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_daily_login_bonus.unity
+    guid: 543290d216166e14ca351310e0789dc0
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_event_advert.unity
+    guid: 8f35ec0c7215f04419833111c89eb338
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_event_enter.unity
+    guid: 58e724ae204c360448620d59274b2e73
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_event_teaser.unity
+    guid: a8943420780415a4c9bd2c2e6b7a0ec5
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_friend_info.unity
+    guid: 9125f73e966288d4485b6528811da9b6
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_general_information.unity
+    guid: 7e10a42b2e9d38e4e9c21977a705c691
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_inbox_message.unity
+    guid: 4c2f4b309058f6c419e373e8d0315720
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_league_ranking.unity
+    guid: 00bba8b28eb578f4aa38a37952f409af
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_level_up_interstitial.unity
+    guid: 596465383ce825d409e9d1005f4e37a3
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_new_features.unity
+    guid: f5fb7da5bf90c3441b4c24412d9ba62b
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_player_code.unity
+    guid: f9bb0dfbb3975de4daff1907e18fc248
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_purchase_confirmed.unity
+    guid: 3d4678aa224ac2348a18b93cc5f465f0
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_purchaseconfirmation.unity
+    guid: 2b110f06614484a42a9e9b1a8a2ec1dd
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_rate_us.unity
+    guid: 632a606600d47d242a61bda1982d6781
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_revive.unity
+    guid: b62c1d015855a374b8191736947b82ae
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_sprite_drop_dialog.unity
+    guid: 14f533ffb52b2b34daff2edc8f70f9ba
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_sprite_evolve_results.unity
+    guid: fc51d83439a2e8f43b826c95710bc26c
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_sprite_inventory_popups.unity
+    guid: 396459b5749a1d1488fc23c5c49e817a
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_sprite_slot.unity
+    guid: cc529ad710654cd479b09ab3d4d63b1e
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_tickets.unity
+    guid: f7a7d546b2b9f304d8d6daa7aaa92bb0
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_ticketsconfirm.unity
+    guid: a67d8c5c8997f934aa0cce921f35f4ca
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_update_game.unity
+    guid: e61c825238005ac4e8b781c527240f97
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_upgrade_confirm.unity
+    guid: 165a287b1a495db4bbba8f19a9ec26dc
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_vip_main.unity
+    guid: 9f25bf53d21c0364fb7fe4f575eb3cab
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_won_VIP.unity
+    guid: 072e72c17e5539441b5d838b24e2406f
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_combo.unity
+    guid: ef3821d2619cc7d45b65d9505722a301
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_debug_display.unity
+    guid: 8d71d2f908134d744bed27eac9c69629
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_debug_status.unity
+    guid: 4a58830cc92041841a95392eb01e845c
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_dialog_background.unity
+    guid: a73a8900e7d258848af53f16067fc873
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_eggman_ftue_01.unity
+    guid: 5b019923e40ad014da06f5a02f1ad203
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_eggman_ftue_02.unity
+    guid: cd8a72a7e1406ae43a4248056053c393
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_eggman_ftue_03.unity
+    guid: 309d84cedd884b3499c20304936dc0f2
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_eggman_ftue_04.unity
+    guid: 1a78c5335269cf54186dd3bf67b35eb5
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_event_pop_up.unity
+    guid: e246108933df7b5479ccf84d142a5311
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ftue_dash_bar.unity
+    guid: a2a4d70138d588140a730d0bbbe815f9
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ftue_enerbeam.unity
+    guid: 7680e11e2b6abad4190575d913f29e60
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ftue_text_box.unity
+    guid: 0f727c1514c4d684da2de968e15761bb
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_game_swipe.unity
+    guid: f6100f3b5b2f889409a57476081cff20
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_gesture_down.unity
+    guid: 25b793314e2bd38419e857d6cadd0da3
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_gesture_left.unity
+    guid: e48bb193c5d1a3342b3aafc2cd69fa58
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_gesture_right.unity
+    guid: 27277dba260736a44a506cb926952fc5
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_gesture_success.unity
+    guid: 2eed181dbd3dade4b84bf6070cec9350
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_gesture_taps.unity
+    guid: 86e48ba998249564b8b73fbf66f42140
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_gesture_up.unity
+    guid: 72c0addaba6dd454b9104b8638a11ae7
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_info.unity
+    guid: e78fd212306a39b44be5d8afa6226b9d
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_info_results.unity
+    guid: 3944f3a4cca757e4fb0c917f590f30e6
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_combo_protected.unity
+    guid: 77e1651e8c7e47e499a940c85d9060dd
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_countdown.unity
+    guid: 5539169b34762cf428f829ebf3add757
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_dashchargedprompt.unity
+    guid: e1bb0bc6dc53da8418be7fdcae2fe54f
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_event.unity
+    guid: d2293d59e8429b44797f887c773ece7f
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_floating_score.unity
+    guid: 494bd03f81b14d045b61113ed6ed9156
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_freerevive.unity
+    guid: ce12c7ee240051349bdce6e3e7758988
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_mission.unity
+    guid: 87f8900f92d37af44b7d12771851a612
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_ringsbanked.unity
+    guid: 3e388e065b9135440b1802e32ab71123
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_switch.unity
+    guid: d31094ee46d6fe94eb43590e63f046a5
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingameHUD.unity
+    guid: cf1c6ba0e71859d4b911f6bb827553ff
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_knuckle_slam.unity
+    guid: 797623f58b3906243980cd0759b7a63e
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_menu_background.unity
+    guid: f87745229ee8d654a998d15a13845d90
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_purchase_blocker.unity
+    guid: 101ef4a13a4abdb4bb065ef18ef05983
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_shadow_ftue_01.unity
+    guid: e6f5aea16e26864499a8336a268e472c
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_shadow_ftue_02.unity
+    guid: abe97efd8cf1b8945b28879d3d72a41f
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_shadow_ftue_03.unity
+    guid: bcbfe9e2830ea8c4c846b2bc79474f20
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_sprite_ingame_feedback.unity
+    guid: 95424647e4b0a95438172d3ed5018523
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_facebook_login_advert.unity
+    guid: 84e44909e358a084782e7efe5dde81b3
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_facebook_login_confirm.unity
+    guid: 73b93452f81a07147864353232c03fac
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_targetted_offer.unity
+    guid: f7e5d9f6bcf9d3b47a9d97cc7655b5ec
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Menus/s_menu_multiplierup.unity
+    guid: f690a75653447c941a67b56667613296
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_notification_prompt.unity
+    guid: be14a16505ebbd844bab00492036cc13
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_turbo_charger.unity
+    guid: 6cd512c051237a447bca8c0523f1ea8d
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Overlays/s_overlay_ingame_friend_score.unity
+    guid: a37d2bc9791ff2646865014bb253bd54
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_age_gate.unity
+    guid: bbb4781fc218af44bb0e6f3a1af9d67d
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_age_range_gate.unity
+    guid: 1e2d2ed21ca1b144ea56003d4f056787
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_player_consent.unity
+    guid: 490d6cfb44040884a879df2acee802db
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_withdraw_consent_confirmation.unity
+    guid: cd2060842386da4429c5a8f284ab4336
+  - enabled: 1
+    path: Assets/Dash Assets/Scenes/Gui Pages/Dialogs/s_dialog_quit_event_confirmation.unity
+    guid: 3ada9f81e5bc3b542a48b9338f49caf8

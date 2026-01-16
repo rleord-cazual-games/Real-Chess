@@ -1,0 +1,255 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!90 &9000000
+Avatar:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: BeeAvatar
+  m_AvatarSize: 2292
+  m_Avatar:
+    serializedVersion: 3
+    m_AvatarSkeleton:
+      data:
+        m_Node:
+        - m_ParentId: -1
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 4
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 7
+          m_AxesId: -1
+        - m_ParentId: 8
+          m_AxesId: -1
+        - m_ParentId: 7
+          m_AxesId: -1
+        - m_ParentId: 7
+          m_AxesId: -1
+        - m_ParentId: 7
+          m_AxesId: -1
+        - m_ParentId: 7
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        m_ID: 0000000062d6ed+f898a0d*97a1044237b74fb279ce284+0d92640,fb7c14a,5efe175024b918970e0beaf+f73594e(8c90847115aefa626238e7d,5f4e6ea,84eb7e351
+        m_AxesArray: []
+    m_AvatarSkeletonPose:
+      data:
+        m_X:
+        - t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: -0.019262085}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: 0.5000001, y: -0.50000006, z: -0.4999999, w: 0.49999997}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -1.907346E-08, y: 0.8588915, z: -0.005124929}
+          q: {x: 0.5033649, y: -0.49661237, z: -0.5033648, w: 0.4966123}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -6.843567E-05, y: 0.005126425, z: 1.0650351E-08}
+          q: {x: 0.013512367, y: 0.7387643, z: -0.67371583, w: -0.012322599}
+          s: {x: 0.9999999, y: 1, z: 0.9999998}
+        - t: {x: -0.57148767, y: -2.9802322E-10, z: 4.7683715E-09}
+          q: {x: -0.014867113, y: -0.04614403, z: -0.0049510743, w: 0.9988119}
+          s: {x: 1.0000029, y: 0.9999999, z: 0.99999714}
+        - t: {x: 0.5032627, y: -0.66124785, z: 8.245311E-08}
+          q: {x: -0.046755515, y: 0.7148423, z: -0.69705856, w: 0.030392962}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -9.677147E-10, y: 2.6193823E-09, z: -0.19707234, w: 0.980389}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.34212714, y: 0, z: 0}
+          q: {x: 7.490658E-10, y: -1.6262377E-09, z: 0.203688, w: 0.97903585}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.023929749, y: -0.014357853, z: 2.167976E-09}
+          q: {x: 5.289455E-16, y: 1.084186E-15, z: -0.6755902, w: 0.7372773}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.22941467, y: -0.09564411, z: 0.080236845}
+          q: {x: -0.12578017, y: 0.27624977, z: 0.8774278, w: 0.37146452}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.22941467, y: -0.09564411, z: -0.080236845}
+          q: {x: 0.12578037, y: -0.27624992, z: 0.87742764, w: 0.3714647}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.22941467, y: -0.09564411, z: -0.080236845}
+          q: {x: 0.30291125, y: -0.1433104, z: 0.34548116, w: 0.8765556}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.22941467, y: -0.09564411, z: 0.080236845}
+          q: {x: -0.3029111, y: 0.14331065, z: 0.34548092, w: 0.8765557}
+          s: {x: 1.0000001, y: 0.99999994, z: 1}
+        - t: {x: 4.6947547E-11, y: 0.025596205, z: -0.017375363}
+          q: {x: -0.024859464, y: -0.042753465, z: -0.69807374, w: 0.7143159}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+    m_DefaultPose:
+      data:
+        m_X:
+        - t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: -0.019262085}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: 0.5000001, y: -0.50000006, z: -0.4999999, w: 0.49999997}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -1.907346E-08, y: 0.8588915, z: -0.005124929}
+          q: {x: 0.5033649, y: -0.49661237, z: -0.5033648, w: 0.4966123}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -6.843567E-05, y: 0.005126425, z: 1.0650351E-08}
+          q: {x: 0.013512367, y: 0.7387643, z: -0.67371583, w: -0.012322599}
+          s: {x: 0.9999999, y: 1, z: 0.9999998}
+        - t: {x: -0.57148767, y: -2.9802322E-10, z: 4.7683715E-09}
+          q: {x: -0.014867113, y: -0.04614403, z: -0.0049510743, w: 0.9988119}
+          s: {x: 1.0000029, y: 0.9999999, z: 0.99999714}
+        - t: {x: 0.5032627, y: -0.66124785, z: 8.245311E-08}
+          q: {x: -0.046755515, y: 0.7148423, z: -0.69705856, w: 0.030392962}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -9.677147E-10, y: 2.6193823E-09, z: -0.19707234, w: 0.980389}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.34212714, y: 0, z: 0}
+          q: {x: 7.490658E-10, y: -1.6262377E-09, z: 0.203688, w: 0.97903585}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.023929749, y: -0.014357853, z: 2.167976E-09}
+          q: {x: 5.289455E-16, y: 1.084186E-15, z: -0.6755902, w: 0.7372773}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.22941467, y: -0.09564411, z: 0.080236845}
+          q: {x: -0.12578017, y: 0.27624977, z: 0.8774278, w: 0.37146452}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.22941467, y: -0.09564411, z: -0.080236845}
+          q: {x: 0.12578037, y: -0.27624992, z: 0.87742764, w: 0.3714647}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.22941467, y: -0.09564411, z: -0.080236845}
+          q: {x: 0.30291125, y: -0.1433104, z: 0.34548116, w: 0.8765556}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.22941467, y: -0.09564411, z: 0.080236845}
+          q: {x: -0.3029111, y: 0.14331065, z: 0.34548092, w: 0.8765557}
+          s: {x: 1.0000001, y: 0.99999994, z: 1}
+        - t: {x: 4.6947547E-11, y: 0.025596205, z: -0.017375363}
+          q: {x: -0.024859464, y: -0.042753465, z: -0.69807374, w: 0.7143159}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+    m_SkeletonNameIDArray: 0000000062d6ed+f898a0d*97a1044235cacd2-1e6fddb488c79e4705f461b/34ed7423661b1ed(987fe237d1419c24aae48cb-33daf2a.4238e7d,5f4e6ea,84eb7e351
+    m_Human:
+      data:
+        serializedVersion: 2
+        m_RootX:
+          t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        m_Skeleton:
+          data:
+            m_Node: []
+            m_ID:
+            m_AxesArray: []
+        m_SkeletonPose:
+          data:
+            m_X: []
+        m_LeftHand:
+          data:
+            m_HandBoneIndex: ffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/f
+        m_RightHand:
+          data:
+            m_HandBoneIndex: ffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/f
+        m_Handles: []
+        m_ColliderArray: []
+        m_HumanBoneIndex: ffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/f
+        m_HumanBoneMass:
+        - 0.14545456
+        - 0.12121213
+        - 0.12121213
+        - 0.048484854
+        - 0.048484854
+        - 0.009696971
+        - 0.009696971
+        - 0.030303033
+        - 0.14545456
+        - 0.14545456
+        - 0.012121214
+        - 0.048484854
+        - 0.006060607
+        - 0.006060607
+        - 0.024242427
+        - 0.024242427
+        - 0.01818182
+        - 0.01818182
+        - 0.006060607
+        - 0.006060607
+        - 0.0024242427
+        - 0.0024242427
+        - 0
+        - 0
+        - 0
+        m_ColliderIndex: ffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/f
+        m_Scale: 1
+        m_ArmTwist: 0.5
+        m_ForeArmTwist: 0.5
+        m_UpperLegTwist: 0.5
+        m_LegTwist: 0.5
+        m_ArmStretch: 0.05
+        m_LegStretch: 0.05
+        m_FeetSpacing: 0
+        m_HasLeftHand: 0
+        m_HasRightHand: 0
+        m_HasTDoF: 0
+    m_HumanSkeletonIndexArray:
+    m_HumanSkeletonReverseIndexArray:
+    m_RootMotionBoneIndex: -1
+    m_RootMotionBoneX:
+      t: {x: 0, y: 0, z: 0}
+      q: {x: 0, y: 0, z: 0, w: 1}
+      s: {x: 1, y: 1, z: 1}
+    m_RootMotionSkeleton:
+      data:
+        m_Node: []
+        m_ID:
+        m_AxesArray: []
+    m_RootMotionSkeletonPose:
+      data:
+        m_X: []
+    m_RootMotionSkeletonIndexArray:
+  m_TOS:
+    0:
+    41279983: Bee_Pelvis/CATRigSpine/CATRigBeeCAT_Neck
+    289867977: Bee_Pelvis/CATRigSpine/CATRigR_WING2
+    591663226: Bee_Pelvis
+    648474458: Bee_Pelvis/CATRigSpine/CATRigL_WING2
+    670790779: Bee_Pelvis/Bee_Leg1
+    1373878094: Buzzbomber_LOD2
+    1888063819: Bee_Pelvis/CATRigSpine/CATRigBeeCAT_Neck/CATRigBeeCAT_HEad
+    2286836083: Bee_Pelvis/CATRigSpine/CATRigR_WING1
+    2836236937: Bee
+    2961498780: Bee_Pelvis/Bee_Leg1/Bee_Leg2
+    3215965920: Bee_Pelvis/CATRigSpine/CATRigL_WING1
+    3220035170: Buzzbomber_LOD0
+    3310010807: Bee_Pelvis/CATRigSpine
+    3313339939: CATRigLLegPlatform
+    3370837748: Buzzbomber_LOD1
+    3477087961: Bee_Pelvis/CATRigLLegUpVectorNode

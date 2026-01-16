@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: activity_spinner_sonic_6
+  m_Rect:
+    serializedVersion: 2
+    x: 794.0761
+    y: 7.026751
+    width: 77.89038
+    height: 115.9465
+  m_Offset: {x: -1.0213016, y: -1.0000042}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.48688796, y: 0.4913753}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 5c51f7a1b38d457488d41275d0dbe028, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 36
+      topology: 0
+      firstVertex: 0
+      vertexCount: 14
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0d000a000c000b000c000a0009000b000a00020009000a00000009000200060009000000070009000600080007000600050004000300000003000400010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 14
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 280
+      _typelessdata: ae4761bd3d0a973e0000000000000000000000008fc2f5bd0ad723bc0000000000000000000000007b14aebd0ad723bc000000000000000000000000c3f528be0ad7a33b0000000000000000000000005c8f42be1f85eb3d0000000000000000000000005c8f42be8fc2753c000000000000000000000000e17a143e3d0a973e000000000000000000000000cdcc4c3e8fc275bc000000000000000000000000cdcc4c3e295c8f3e000000000000000000000000ae47e13d85eb91be000000000000000000000000cdccccbdcdccccbc000000000000000000000000cdccccbd85eb91be000000000000000000000000c3f528be5c8f82be0000000000000000000000005c8f42be14ae47be000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 794.0761
+      y: 7.026751
+      width: 77.89038
+      height: 115.9465
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 200, y: 832, z: 200, w: 64}

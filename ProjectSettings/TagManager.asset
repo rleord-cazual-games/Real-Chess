@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Menu Camera
+  - Menu Root
+  - Dialog Root
+  - Overlay Root
+  - Background Camera
+  - Dialog Camera
+  - CharacterRoot
+  - SpriteRoot
+  - Ranking Leaderboard Entry
+  - Ranking Prize Box Entry
+  - Event Banner
+  - InboxBanner
+  - SpriteDatabase
+  - SpritePacks
+  - Achievement Menu Entry
+  - SpriteInventory
+  - Boss
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Track
+  - Debug UI
+  - Menu UI
+  - Player
+  - Background UI
+  - Particles UI
+  - Dialog UI
+  - Boot
+  - Character
+  - Powerup
+  - ScenicFloor
+  - JunctionTrack
+  - skybox
+  - Object Ignore Light
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: ProgressLadder
+    uniqueID: 2939465213
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: PTXPromo
+    uniqueID: 4051601871
+    locked: 0

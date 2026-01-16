@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: ftue-success-hand
+  m_Rect:
+    serializedVersion: 2
+    x: 721
+    y: 690
+    width: 221
+    height: 256
+  m_Offset: {x: -6.5863132E-06, y: -0.11798096}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 124.157295
+  m_Pivot: {x: 0.49999997, y: 0.49953914}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: b3fd97217646e3d4585ae580d32e169c, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 36
+      topology: 0
+      firstVertex: 0
+      vertexCount: 14
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0d000c000b000a000b000c0004000b000a00090004000a00080004000900070004000800060004000700050004000600000004000500030004000000010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 14
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 280
+      _typelessdata: 0bd7633f93d1c13e00000000000000000000000058e9443f326054bf0000000000000000000000000bd7633fa59418bf000000000000000000000000571b2a3f6f7d79bf000000000000000000000000cc1d093f2ef683bf0000000000000000000000006ce1c33e2fc41e3f0000000000000000000000005882b73e46bf603f0000000000000000000000000706863e2ef6833f000000000000000000000000966d77bd2ef6833f000000000000000000000000332eefbd1fcf623f000000000000000000000000f4db21bfd0eee63d000000000000000000000000a7c940bf2ef683bf0000000000000000000000000bd763bfa8304ebe0000000000000000000000000bd763bf09a23bbf000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 721
+      y: 690
+      width: 221
+      height: 256
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 721, y: 690.118}
+    settingsRaw: 67
+    uvTransform: {x: 124.157295, y: 831.5, z: 124.157295, w: 818}

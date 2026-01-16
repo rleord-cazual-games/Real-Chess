@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: palm_tree
+  m_Rect:
+    serializedVersion: 2
+    x: 616
+    y: 258
+    width: 229
+    height: 256
+  m_Offset: {x: 0, y: -0.08203125}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 178.90625
+  m_Pivot: {x: 0.5, y: 0.49967957}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 1066d05fa20a82f459c33c993011c513, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 57
+      topology: 0
+      firstVertex: 0
+      vertexCount: 20
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1300120011000a0011001200090011000a00080006000f0005000f00060010000f0005000e000d000b000c000b000d0007000b000c000a000b00070009000a000700080009000700060008000700000006000700050006000000040005000000030004000000010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 20
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 400
+      _typelessdata: 35f6163f4a28373f0000000000000000000000000ad7233f338e243f0000000000000000000000000ad7233fa94b343f0000000000000000000000002c11003f1bf4113f0000000000000000000000000c84e33e5dad173f0000000000000000000000006ba7e03e5dad173f000000000000000000000000dd4fbe3e5dad173f000000000000000000000000f9b9b5be4a28373f0000000000000000000000006c62933e4a2837bf0000000000000000000000000c84e3be4a2837bf000000000000000000000000e48715bfcf9a423e000000000000000000000000c81d1ebffe891a3e00000000000000000000000069fa20bfc5b5ab3e0000000000000000000000000ad723bfd93a8c3e0000000000000000000000000ad723bfbcd0143e0000000000000000000000000ad7233fe7ef07bf0000000000000000000000000ad7233fc5faf83e000000000000000000000000c81d1ebf5dad17bf0000000000000000000000000ad723bf4143a03d0000000000000000000000000ad723bf385e89be000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 616
+      y: 258
+      width: 229
+      height: 256
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 616, y: 258.08203}
+    settingsRaw: 67
+    uvTransform: {x: 178.90625, y: 730.5, z: 178.90625, w: 386}

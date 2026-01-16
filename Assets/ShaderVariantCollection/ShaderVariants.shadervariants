@@ -1,0 +1,166 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!200 &20000000
+ShaderVariantCollection:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: ShaderVariants
+  m_Shaders:
+  - first: {fileID: 4800000, guid: dd22e21b4bc5d06489e0f4580684e18b, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: e39a4cc2e4137a04ab7d20e8f41fb8b2, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 106, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: UNITY_COLORSPACE_GAMMA _SUNDISK_SIMPLE
+        passType: 0
+  - first: {fileID: 207, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: SOFTPARTICLES_OFF
+        passType: 0
+  - first: {fileID: 10770, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: UNITY_UI_ALPHACLIP
+        passType: 0
+  - first: {fileID: 4800000, guid: fd2c660381f2d2e49bf1155987af91e8, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: bab8fe10f492f9240b4b38b9b2f14301, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: ce99a1be91168e24d984547b3a6acedb, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: fe3d7dd664c88004dab10914413b323b, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: d154b5f70e8090348a76f0409cf66c52, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: 105a055e3ee203047b07c6c15fe65a0e, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: b9a779b9821b6464f9b6c49c42a28731, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: 24ede607fbf497249b1302ae9bbb2f9f, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: f4341defe6f8c3949a5f46c57683984b, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: a99cb08b3e09a2c4892f8a280d5e2da4, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: e7503cfc9132a994bb0d587c920747a5, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: 256a4ea1d30cce646acdc1e00775c5b2, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: 065369e753cb40f4faa285c2b83c6eb3, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: 881a2c36281c43f438da2bc1fad3abd6, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: c8c5c92ee55520e42ac80dae769ef23f, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: 93d5878dd939f1e4aacc997f3a65d729, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: 14d8380c6f7da834893fe62b88bccd3e, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: 380910a798d6acd48bcd57ba3cba74b8, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: d541f7a60e2c0f441bd0eea6e0208e8c, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: cf47a8d7385701a4aa7f2854dc94fe23, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: 768aa8536d5629d40b39f1a8b68ed068, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: 9ba2ebc5d882695449809c408c3bf3b2, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: a570586996352c44485183f72eb0b5f0, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: 76b49efb1b349a047a5fe11a072ab8e3, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4
+  - first: {fileID: 4800000, guid: f03c15429f96c85499021d6ef7c4e5ff, type: 3}
+    second:
+      variants:
+      - keywords: TRACKBEND_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: ed33962152c0cc74eb4925558dd97357, type: 3}
+    second:
+      variants:
+      - keywords: DIRECTIONAL DIRLIGHTMAP_OFF DYNAMICLIGHTMAP_OFF LIGHTMAP_OFF SHADOWS_OFF TRACKBEND_ON
+        passType: 4

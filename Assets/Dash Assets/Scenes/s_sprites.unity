@@ -1,0 +1,4745 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!104 &103
+RenderSettings:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientEquatorColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientGroundColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1}
+--- !u!157 &104
+LightmapSettings:
+  serializedVersion: 9
+  m_ObjectHideFlags: 0
+  m_GIWorkflowMode: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_TemporalCoherenceThreshold: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 8
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_TextureWidth: 1024
+    m_TextureHeight: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_FinalGather: 0
+    m_FinalGatherFiltering: 1
+    m_FinalGatherRayCount: 256
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 0
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 500
+    m_PVRBounces: 2
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVRFilteringMode: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 5
+    m_PVRFilteringGaussRadiusAO: 2
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+  m_LightingDataAsset: {fileID: 112000000, guid: b1b935b5d31b3e045bd628631b36eb52, type: 2}
+  m_ShadowMaskMode: 2
+--- !u!1 &1
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 52}
+  m_Layer: 0
+  m_Name: ConsumableSprites
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &2
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 53}
+  - component: {fileID: 106}
+  - component: {fileID: 105}
+  m_Layer: 0
+  m_Name: IncreaseRingMultiplierLv2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &3
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 54}
+  - component: {fileID: 110}
+  - component: {fileID: 109}
+  - component: {fileID: 108}
+  - component: {fileID: 107}
+  m_Layer: 0
+  m_Name: IncreaseEnerbeamDuration_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &4
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 55}
+  - component: {fileID: 113}
+  - component: {fileID: 112}
+  - component: {fileID: 111}
+  m_Layer: 0
+  m_Name: ExtraReviveLv1_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &5
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 56}
+  - component: {fileID: 116}
+  - component: {fileID: 115}
+  - component: {fileID: 114}
+  m_Layer: 0
+  m_Name: ComboWindowLv1_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &6
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 57}
+  - component: {fileID: 118}
+  - component: {fileID: 117}
+  m_Layer: 0
+  m_Name: IncreaseRingMultiplierLv3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &7
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 58}
+  - component: {fileID: 122}
+  - component: {fileID: 121}
+  - component: {fileID: 120}
+  - component: {fileID: 119}
+  m_Layer: 0
+  m_Name: IncreaseEnerbeamChance_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &8
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 59}
+  - component: {fileID: 125}
+  - component: {fileID: 124}
+  - component: {fileID: 123}
+  m_Layer: 0
+  m_Name: ExtraReviveLv3_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &9
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 60}
+  - component: {fileID: 128}
+  - component: {fileID: 127}
+  - component: {fileID: 126}
+  m_Layer: 0
+  m_Name: RingsCollectedMultiplierLv3_Multiplier
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &10
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 61}
+  - component: {fileID: 131}
+  - component: {fileID: 130}
+  - component: {fileID: 129}
+  m_Layer: 0
+  m_Name: ComboWindowLv2_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &11
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 62}
+  - component: {fileID: 133}
+  - component: {fileID: 132}
+  m_Layer: 0
+  m_Name: RescueFromFallsLv2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &12
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 63}
+  - component: {fileID: 135}
+  - component: {fileID: 134}
+  m_Layer: 0
+  m_Name: OrbScoreLv1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &13
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 64}
+  - component: {fileID: 138}
+  - component: {fileID: 137}
+  - component: {fileID: 136}
+  m_Layer: 0
+  m_Name: BankRingsDroppedLv3_Multiplier
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &14
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 65}
+  - component: {fileID: 140}
+  - component: {fileID: 139}
+  m_Layer: 0
+  m_Name: IncreaseOrbMagnetChance
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &15
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 66}
+  - component: {fileID: 143}
+  - component: {fileID: 142}
+  - component: {fileID: 141}
+  m_Layer: 0
+  m_Name: BossDamageMultiplier_Multiplier
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &16
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 67}
+  - component: {fileID: 146}
+  - component: {fileID: 145}
+  - component: {fileID: 144}
+  m_Layer: 0
+  m_Name: IncreaseGlobalMultiplierLv3_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &17
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 68}
+  - component: {fileID: 147}
+  m_Layer: 0
+  m_Name: CrabMeatStreakScoreBonus
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &18
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 69}
+  - component: {fileID: 149}
+  - component: {fileID: 148}
+  m_Layer: 0
+  m_Name: FinalDash
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &19
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 70}
+  - component: {fileID: 151}
+  - component: {fileID: 150}
+  m_Layer: 0
+  m_Name: IncreaseHeadStartDuration
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &20
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 71}
+  - component: {fileID: 152}
+  m_Layer: 0
+  m_Name: SpriteDatabase
+  m_TagString: SpriteInventory
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &21
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 72}
+  - component: {fileID: 154}
+  - component: {fileID: 153}
+  m_Layer: 0
+  m_Name: EnemiesToRingsLv1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &22
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 73}
+  - component: {fileID: 156}
+  - component: {fileID: 155}
+  m_Layer: 0
+  m_Name: IncreaseRingMultiplierLv1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &23
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 74}
+  - component: {fileID: 158}
+  - component: {fileID: 157}
+  m_Layer: 0
+  m_Name: IncreaseOrbMagnetDuration
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &24
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 75}
+  - component: {fileID: 162}
+  - component: {fileID: 161}
+  - component: {fileID: 160}
+  - component: {fileID: 159}
+  m_Layer: 0
+  m_Name: IncreaseMagnetDuration_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &25
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 76}
+  - component: {fileID: 164}
+  - component: {fileID: 163}
+  m_Layer: 0
+  m_Name: EnemiesToRingsLv3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &26
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 77}
+  - component: {fileID: 168}
+  - component: {fileID: 167}
+  - component: {fileID: 166}
+  - component: {fileID: 165}
+  m_Layer: 0
+  m_Name: IncreaseTwoTimesMultiplierChance_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &27
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 78}
+  - component: {fileID: 171}
+  - component: {fileID: 170}
+  - component: {fileID: 169}
+  m_Layer: 0
+  m_Name: BankRingsDroppedLv2_Multiplier
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &28
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 79}
+  - component: {fileID: 175}
+  - component: {fileID: 174}
+  - component: {fileID: 173}
+  - component: {fileID: 172}
+  m_Layer: 0
+  m_Name: IncreaseDashBarFillrate_Multiplier
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &29
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 80}
+  m_Layer: 0
+  m_Name: DO NOT change used Sprites Objects Names. They are used as IDs
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &30
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 81}
+  m_Layer: 0
+  m_Name: DurableSprites
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &31
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 82}
+  - component: {fileID: 178}
+  - component: {fileID: 177}
+  - component: {fileID: 176}
+  m_Layer: 0
+  m_Name: RingsCollectedMultiplierLv2_Multiplier
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &32
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 83}
+  - component: {fileID: 179}
+  m_Layer: 0
+  m_Name: OrbStreakScoreBonus
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &33
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 84}
+  - component: {fileID: 183}
+  - component: {fileID: 182}
+  - component: {fileID: 181}
+  - component: {fileID: 180}
+  m_Layer: 0
+  m_Name: IncreaseShieldChance_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &34
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 85}
+  - component: {fileID: 184}
+  m_Layer: 0
+  m_Name: RingStreakScoreBonus
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &35
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 86}
+  - component: {fileID: 186}
+  - component: {fileID: 185}
+  m_Layer: 0
+  m_Name: OrbScoreLv2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &36
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 87}
+  - component: {fileID: 190}
+  - component: {fileID: 189}
+  - component: {fileID: 188}
+  - component: {fileID: 187}
+  m_Layer: 0
+  m_Name: IncreaseShieldDuration_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &37
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 88}
+  - component: {fileID: 192}
+  - component: {fileID: 191}
+  m_Layer: 0
+  m_Name: OrbScoreLv3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &38
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 89}
+  - component: {fileID: 194}
+  - component: {fileID: 193}
+  m_Layer: 0
+  m_Name: RescueFromFallsLv3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &39
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 90}
+  - component: {fileID: 197}
+  - component: {fileID: 196}
+  - component: {fileID: 195}
+  m_Layer: 0
+  m_Name: RingsCollectedMultiplierLv1_Multiplier
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &40
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 91}
+  - component: {fileID: 201}
+  - component: {fileID: 200}
+  - component: {fileID: 199}
+  - component: {fileID: 198}
+  m_Layer: 0
+  m_Name: IncreaseTwoTimesMultiplierDuration_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &41
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 92}
+  - component: {fileID: 204}
+  - component: {fileID: 203}
+  - component: {fileID: 202}
+  m_Layer: 0
+  m_Name: ComboWindowLv3_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &42
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 93}
+  - component: {fileID: 207}
+  - component: {fileID: 206}
+  - component: {fileID: 205}
+  m_Layer: 0
+  m_Name: IncreasePowerupChances_Max
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &43
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 94}
+  - component: {fileID: 209}
+  - component: {fileID: 208}
+  m_Layer: 0
+  m_Name: RescueFromFallsLv1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &44
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 95}
+  - component: {fileID: 213}
+  - component: {fileID: 212}
+  - component: {fileID: 211}
+  - component: {fileID: 210}
+  m_Layer: 0
+  m_Name: IncreaseMagnetChance_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &45
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 96}
+  - component: {fileID: 216}
+  - component: {fileID: 215}
+  - component: {fileID: 214}
+  m_Layer: 0
+  m_Name: IncreaseGlobalMultiplierLv2_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &46
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 97}
+  - component: {fileID: 219}
+  - component: {fileID: 218}
+  - component: {fileID: 217}
+  m_Layer: 0
+  m_Name: IncreaseGlobalMultiplierLv1_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &47
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 98}
+  - component: {fileID: 221}
+  - component: {fileID: 220}
+  m_Layer: 0
+  m_Name: DoubleAllComboScores
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &48
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 99}
+  - component: {fileID: 224}
+  - component: {fileID: 223}
+  - component: {fileID: 222}
+  m_Layer: 0
+  m_Name: ExtraReviveLv2_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &49
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 100}
+  - component: {fileID: 227}
+  - component: {fileID: 226}
+  - component: {fileID: 225}
+  m_Layer: 0
+  m_Name: BankRingsDroppedLv1_Multiplier
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &50
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 101}
+  - component: {fileID: 231}
+  - component: {fileID: 230}
+  - component: {fileID: 229}
+  - component: {fileID: 228}
+  m_Layer: 0
+  m_Name: IncreaseDashDuration_Extra
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &51
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 102}
+  - component: {fileID: 233}
+  - component: {fileID: 232}
+  m_Layer: 0
+  m_Name: EnemiesToRingsLv2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &52
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 73}
+  - {fileID: 53}
+  - {fileID: 57}
+  - {fileID: 90}
+  - {fileID: 82}
+  - {fileID: 60}
+  - {fileID: 55}
+  - {fileID: 99}
+  - {fileID: 59}
+  - {fileID: 63}
+  - {fileID: 86}
+  - {fileID: 88}
+  - {fileID: 85}
+  - {fileID: 83}
+  - {fileID: 68}
+  - {fileID: 100}
+  - {fileID: 78}
+  - {fileID: 64}
+  - {fileID: 94}
+  - {fileID: 62}
+  - {fileID: 89}
+  - {fileID: 98}
+  - {fileID: 97}
+  - {fileID: 96}
+  - {fileID: 67}
+  - {fileID: 56}
+  - {fileID: 61}
+  - {fileID: 92}
+  - {fileID: 72}
+  - {fileID: 102}
+  - {fileID: 76}
+  - {fileID: 93}
+  - {fileID: 66}
+  m_Father: {fileID: 71}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &53
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &54
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &55
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 6
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &56
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 25
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &57
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &58
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &59
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 8
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &60
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &61
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 10}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 26
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &62
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 11}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 19
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &63
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 12}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 9
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &64
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 13}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 17
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &65
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 14}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 10
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &66
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 15}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 32
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &67
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 16}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 24
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &68
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 17}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 14
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &69
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 13
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &70
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 19}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 12
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &71
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 20}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 81}
+  - {fileID: 52}
+  - {fileID: 80}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &72
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 28
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &73
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &74
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 11
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &75
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &76
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 30
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &77
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 6
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &78
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 16
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &79
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &80
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 29}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.6958698, y: 1.0251175, z: 0.11071953}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 71}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &81
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 30}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 75}
+  - {fileID: 95}
+  - {fileID: 54}
+  - {fileID: 58}
+  - {fileID: 79}
+  - {fileID: 91}
+  - {fileID: 77}
+  - {fileID: 84}
+  - {fileID: 87}
+  - {fileID: 101}
+  - {fileID: 65}
+  - {fileID: 74}
+  - {fileID: 70}
+  - {fileID: 69}
+  m_Father: {fileID: 71}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &82
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &83
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 32}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 13
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &84
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 33}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 7
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &85
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 34}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 12
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &86
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 35}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 10
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &87
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 36}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 8
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &88
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 37}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 11
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &89
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 38}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 20
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &90
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 39}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &91
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 40}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &92
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 41}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 27
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &93
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 42}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 31
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &94
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 43}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 18
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &95
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &96
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 45}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 23
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &97
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 46}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 22
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &98
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 47}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 21
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &99
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 48}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 7
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &100
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 49}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 15
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &101
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 50}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 81}
+  m_RootOrder: 9
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &102
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 51}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 52}
+  m_RootOrder: 29
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ec6eb061bbc1e63d479834193d900a4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 20
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0, b: 0, a: 1}
+  m_secondaryColour: {r: 0, g: 1, b: 0.37931037, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -1041142709
+  AbilityStringIdentifier: 1877733821
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 0
+--- !u!114 &107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 28000000500000006e00000096000000be0000001801000054010000860100002602000020030000e8030000780500006c07000060090000480d0000
+  m_consumableSellPrices:
+--- !u!114 &108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 15%
+  - 30%
+  - 50%
+  - 65%
+  - 80%
+  - 100%
+  - 115%
+  - 130%
+  - 150%
+  - 165%
+  - 180%
+  - 200%
+  - 215%
+  - 230%
+  - 250%
+  - 250%
+  - 250%
+  m_consumableEffectString: 0%
+--- !u!114 &109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b90f053947716858fa2bea7f20eb0d87, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f0000000f0000000f000000
+    m_consumableFactor: 0
+--- !u!114 &110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 3
+  m_IsFTUESprite: 0
+  m_cost: 0
+  m_costRedRings: 0
+  m_sortWeighting: 3
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.5529412, g: 0, b: 1, a: 0.76862746}
+  m_secondaryColour: {r: 0, g: 0.7931032, b: 1, a: 1}
+  DropRate: 8
+  NameStringIdentifier: -979541013
+  AbilityStringIdentifier: 1297703178
+  m_displayImageChild: {fileID: 21300000, guid: 02f4803e34084e244a955f809852c59c, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: 50b3c3c7674e81145bcaf521675ce6a8, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: 04dcf455856bc8143a71f286a5528c89, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: 96000000
+--- !u!114 &112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 508d0632e54b084c3027bd5fa28d166b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_numRevives: 1
+--- !u!114 &113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 252
+  m_IsFTUESprite: 1
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1014
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 1, b: 0.07242346, a: 1}
+  m_secondaryColour: {r: 0.6295265, g: 1, b: 0, a: 1}
+  DropRate: 25
+  NameStringIdentifier: -1928503549
+  AbilityStringIdentifier: 453131187
+  m_displayImage: {fileID: 21300000, guid: 44e13ed967fcd7e458ea361996585c90, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: 64000000
+--- !u!114 &115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6278a29a5a273e4ba5031869abb7797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 1
+--- !u!114 &116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 243
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 1005
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.81894153, b: 0, a: 0.76862746}
+  m_secondaryColour: {r: 0.8300836, g: 1, b: 0, a: 1}
+  DropRate: 30
+  NameStringIdentifier: 1006976645
+  AbilityStringIdentifier: 1752527665
+  m_displayImage: {fileID: 21300000, guid: 806f124d76901344fbe35b3859dcb37f, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ec6eb061bbc1e63d479834193d900a4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 1
+  m_costRedRings: 1
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0, b: 0.7241378, a: 1}
+  m_secondaryColour: {r: 0.4896555, g: 0, b: 1, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -1699296505
+  AbilityStringIdentifier: 883709681
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 0
+--- !u!114 &119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 28000000500000006e00000096000000be0000001801000054010000860100002602000020030000e8030000780500006c07000060090000480d0000
+  m_consumableSellPrices:
+--- !u!114 &120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  - 160%
+  - 170%
+  - 180%
+  - 190%
+  - 200%
+  - 200%
+  - 200%
+  m_consumableEffectString: 0%
+--- !u!114 &121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51121aca4ec19ea48e77b94bc0f3ce4f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors: 060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f00000010000000110000001200000013000000140000001400000014000000
+    m_consumableFactor: 0
+--- !u!114 &122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 4
+  m_IsFTUESprite: 0
+  m_cost: 0
+  m_costRedRings: 0
+  m_sortWeighting: 2
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0, b: 0, a: 0.6117647}
+  m_secondaryColour: {r: 1, g: 0.32352942, b: 0.7574037, a: 1}
+  DropRate: 8
+  NameStringIdentifier: 1676430581
+  AbilityStringIdentifier: -1268164071
+  m_displayImageChild: {fileID: 21300000, guid: 0cd96805ac78f634a99918dc9b9b129c, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: 92a237abadb6d094dba1b6ee9aa59713, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: c899f333d57f9444e89db9f3c92764cb, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: 34080000
+--- !u!114 &124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 508d0632e54b084c3027bd5fa28d166b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_numRevives: 3
+--- !u!114 &125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 250
+  m_IsFTUESprite: 1
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1012
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 0.8412256, b: 1, a: 1}
+  m_secondaryColour: {r: 0, g: 0.0891366, b: 1, a: 1}
+  DropRate: 25
+  NameStringIdentifier: -343516107
+  AbilityStringIdentifier: -1074392703
+  m_displayImage: {fileID: 21300000, guid: 086226a2dcae511439a052ab0e052944, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 2
+--- !u!114 &126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: 34080000
+--- !u!114 &127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84058e4996e93cc03e3855927659fed4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 4
+--- !u!114 &128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 244
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1006
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0, b: 0.18384409, a: 1}
+  m_secondaryColour: {r: 1, g: 0.23137254, b: 0.8351412, a: 1}
+  DropRate: 10
+  NameStringIdentifier: 1497652128
+  AbilityStringIdentifier: 600772325
+  m_displayImage: {fileID: 21300000, guid: 8f160015313059e469261b5bae100389, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 2
+--- !u!114 &129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 10}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: f4010000
+--- !u!114 &130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 10}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6278a29a5a273e4ba5031869abb7797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 2
+--- !u!114 &131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 10}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 242
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 1004
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 1, b: 0.32311964, a: 0.76862746}
+  m_secondaryColour: {r: 0, g: 1, b: 0.9247911, a: 1}
+  DropRate: 30
+  NameStringIdentifier: 388525382
+  AbilityStringIdentifier: 1129849074
+  m_displayImage: {fileID: 21300000, guid: 8e661650c7d08c64495f30eb576a0043, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 1
+--- !u!114 &132
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 11}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a41ac0799d9c66594ee1ad30657b4e5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_numRescues: 2
+--- !u!114 &133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 11}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.37905693, g: 0, b: 0.8455882, a: 1}
+  m_secondaryColour: {r: 1, g: 0.21323532, b: 0.58762676, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 6966629
+  AbilityStringIdentifier: 108368721
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &134
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 12}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c70efdcf3ca2473980a51a3e2b40d169, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 12}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.8622718, b: 0.28676468, a: 0.34509805}
+  m_secondaryColour: {r: 1, g: 0.6, b: 0, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -1956035751
+  AbilityStringIdentifier: 1194411137
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 13}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: c4090000
+--- !u!114 &137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 13}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: daf5b470a95ca347eecc7c416645f689, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 0.75
+--- !u!114 &138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 13}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 253
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1009
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 0.78039217, b: 0.25216004, a: 1}
+  m_secondaryColour: {r: 0.27855146, g: 1, b: 0, a: 1}
+  DropRate: 10
+  NameStringIdentifier: -1238087214
+  AbilityStringIdentifier: -1752784199
+  m_displayImage: {fileID: 21300000, guid: 2c2070a07b8004844ba6bdc1d6f3a592, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 2
+--- !u!114 &139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 14}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05af28d8713c1cab94f89a3c76ca7a45, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 14}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.65324533, g: 0, b: 0.83823526, a: 0.8784314}
+  m_secondaryColour: {r: 1, g: 0.35294116, b: 0.63407695, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 1328599493
+  AbilityStringIdentifier: 1227821041
+  m_displayImageChild: {fileID: 0}
+  m_displayImageTeen: {fileID: 0}
+  m_displayImageAdult: {fileID: 0}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 0
+  m_secondEvolveAwardedXP: 0
+  m_maxLevelAwardedXP: 0
+  m_teenEvolveRecipe:
+  - m_type: -1
+    m_level: 0
+  - m_type: 0
+    m_level: 1
+  m_adultEvolveRecipe:
+  - m_type: 1
+    m_level: 0
+  - m_type: 0
+    m_level: 1
+  - m_type: 0
+    m_level: 5
+--- !u!114 &141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 15}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: fa000000
+--- !u!114 &142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 15}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10e244df1fd617093a8c06e942d11c7f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 2
+--- !u!114 &143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 15}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 239
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 2000
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0, b: 0, a: 1}
+  m_secondaryColour: {r: 1, g: 0.88823533, b: 0.78676474, a: 0.722}
+  DropRate: 0
+  NameStringIdentifier: 1664336738
+  AbilityStringIdentifier: -180574254
+  m_displayImage: {fileID: 21300000, guid: f1d5fb0be5f0fe247977169e9f1f2b57, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: f1d5fb0be5f0fe247977169e9f1f2b57, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 16}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: c4090000
+--- !u!114 &145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 16}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bd952b1b53ebdc3614100a69e801554, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 1
+--- !u!114 &146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 16}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 247
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 1000
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.26740947, b: 0, a: 1}
+  m_secondaryColour: {r: 1, g: 0.5586207, b: 0, a: 1}
+  DropRate: 10
+  NameStringIdentifier: 575662502
+  AbilityStringIdentifier: -1510700585
+  m_displayImage: {fileID: 21300000, guid: 41db7f53fce26d5409b4d8d6eb9402d2, type: 2}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 2
+--- !u!114 &147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 17}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0, b: 0, a: 1}
+  m_secondaryColour: {r: 1, g: 0.7673607, b: 0.19117647, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 986006753
+  AbilityStringIdentifier: -1308539392
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a5be67b1702c14827586a4ec2514944, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 1
+  m_costRedRings: 1
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 1, b: 1, a: 0.58431375}
+  m_secondaryColour: {r: 1, g: 0.9827585, b: 0.375, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 2113239170
+  AbilityStringIdentifier: 125709767
+  m_displayImageChild: {fileID: 0}
+  m_displayImageTeen: {fileID: 0}
+  m_displayImageAdult: {fileID: 0}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 0
+  m_secondEvolveAwardedXP: 0
+  m_maxLevelAwardedXP: 0
+  m_teenEvolveRecipe:
+  - m_type: -1
+    m_level: 0
+  - m_type: 0
+    m_level: 1
+  m_adultEvolveRecipe:
+  - m_type: 1
+    m_level: 0
+  - m_type: 0
+    m_level: 1
+  - m_type: 0
+    m_level: 5
+--- !u!114 &150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 19}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a33a9074b2dcbe038d3c957cc3260d6a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 19}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 1
+  m_costRedRings: 1
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.16861068, g: 0.6985294, b: 0, a: 0.58431375}
+  m_secondaryColour: {r: 0.7844828, g: 1, b: 0.375, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -860420463
+  AbilityStringIdentifier: 456265853
+  m_displayImageChild: {fileID: 0}
+  m_displayImageTeen: {fileID: 0}
+  m_displayImageAdult: {fileID: 0}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 0
+  m_secondEvolveAwardedXP: 0
+  m_maxLevelAwardedXP: 0
+  m_teenEvolveRecipe:
+  - m_type: -1
+    m_level: 0
+  - m_type: 0
+    m_level: 1
+  m_adultEvolveRecipe:
+  - m_type: 1
+    m_level: 0
+  - m_type: 0
+    m_level: 1
+  - m_type: 0
+    m_level: 5
+--- !u!114 &152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 20}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be37fc6c9c395291779dbd7c76365eda, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b60a34fee343d806f6c6f2ebe4847cf3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.9724138, b: 0, a: 1}
+  m_secondaryColour: {r: 0.42647058, g: 0.42647058, b: 0.42647058, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -996037257
+  AbilityStringIdentifier: 150579887
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 0
+--- !u!114 &155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ec6eb061bbc1e63d479834193d900a4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.90344834, g: 1, b: 0, a: 1}
+  m_secondaryColour: {r: 0, g: 0.66896534, b: 1, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -1759763433
+  AbilityStringIdentifier: 1558943999
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 0
+--- !u!114 &157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2276ddeca66ef11454db2a119e6f9166, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 1
+  m_costRedRings: 1
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.24056755, g: 0.1397059, b: 1, a: 0.58431375}
+  m_secondaryColour: {r: 0, g: 0.751724, b: 1, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -1063331755
+  AbilityStringIdentifier: 1777726224
+  m_displayImageChild: {fileID: 0}
+  m_displayImageTeen: {fileID: 0}
+  m_displayImageAdult: {fileID: 0}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 0
+  m_secondEvolveAwardedXP: 0
+  m_maxLevelAwardedXP: 0
+  m_teenEvolveRecipe:
+  - m_type: -1
+    m_level: 0
+  - m_type: 0
+    m_level: 1
+  m_adultEvolveRecipe:
+  - m_type: 1
+    m_level: 0
+  - m_type: 0
+    m_level: 1
+  - m_type: 0
+    m_level: 5
+--- !u!114 &159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 1e0000003c0000005a0000007800000096000000f00000002c0100005e010000f4010000bc0200008403000014050000a406000098080000b80b0000
+  m_consumableSellPrices:
+--- !u!114 &160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 10%
+  - 20%
+  - 30%
+  - 40%
+  - 50%
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  - 150%
+  - 150%
+  m_consumableEffectString: 0%
+--- !u!114 &161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 182a85ab00225332b3b0798a3b683010, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0.65
+    - 1.3
+    - 1.95
+    - 2.6
+    - 3.25
+    - 3.9
+    - 4.55
+    - 5.2
+    - 5.85
+    - 6.5
+    - 7.15
+    - 7.8
+    - 8.45
+    - 9.1
+    - 9.75
+    - 9.75
+    - 9.75
+    m_consumableFactor: 0
+--- !u!114 &162
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 1
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 7
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 1, b: 0.83448267, a: 0.50980395}
+  m_secondaryColour: {r: 0, g: 0.4401114, b: 1, a: 1}
+  DropRate: 15
+  NameStringIdentifier: -924282061
+  AbilityStringIdentifier: -1667703161
+  m_displayImageChild: {fileID: 21300000, guid: 52e247d16993f1943a8b81629cf3b7cd, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: 1d39c424062f967468e7d35db56f0eea, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: f68a62564d9c33e41b0252d03b369441, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b60a34fee343d806f6c6f2ebe4847cf3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.9724138, b: 0, a: 1}
+  m_secondaryColour: {r: 0.42647058, g: 0.42647058, b: 0.42647058, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 482903511
+  AbilityStringIdentifier: -1247564142
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 0
+--- !u!114 &165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 320000005a00000078000000a0000000c80000002c0100005e0100009a01000044020000520300004c040000dc050000d0070000c4090000ac0d0000
+  m_consumableSellPrices:
+--- !u!114 &166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  - 160%
+  - 170%
+  - 180%
+  - 190%
+  - 200%
+  m_consumableEffectString: 0%
+--- !u!114 &167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8f30b6bc0820d8618c1cfa7887ac06d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    m_consumableFactor: 0
+--- !u!114 &168
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 8
+  m_IsFTUESprite: 0
+  m_cost: 0
+  m_costRedRings: 0
+  m_sortWeighting: 5
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.102941155, b: 0.102941155, a: 0.85882354}
+  m_secondaryColour: {r: 1, g: 0.41568625, b: 0.7574853, a: 1}
+  DropRate: 5
+  NameStringIdentifier: -1875782329
+  AbilityStringIdentifier: -1775367309
+  m_displayImageChild: {fileID: 21300000, guid: 340e172402ac7e048a4188866b34c290, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: 2e821c61a2823224da7b5a9009946f67, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: b09a7b86e4769324ba5449acf59282d2, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: bc020000
+--- !u!114 &170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: daf5b470a95ca347eecc7c416645f689, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 0.5
+--- !u!114 &171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 254
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1010
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 0.5782294, b: 0.78039217, a: 1}
+  m_secondaryColour: {r: 0, g: 0.9916434, b: 1, a: 1}
+  DropRate: 10
+  NameStringIdentifier: -2080232624
+  AbilityStringIdentifier: -1515143109
+  m_displayImage: {fileID: 21300000, guid: 1e6a1c0898ea8174ebf4403e116d3ee1, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 1
+--- !u!114 &172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 2300000046000000640000008c000000aa0000000401000040010000720100001c020000ee020000b60300004605000008070000fc080000800c0000
+  m_consumableSellPrices:
+--- !u!114 &173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 10%
+  - 20%
+  - 30%
+  - 40%
+  - 50%
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  - 150%
+  - 150%
+  m_consumableEffectString: 0%
+--- !u!114 &174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9949f93caa78328e73bf353b27404fe7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 1.1
+    - 1.2
+    - 1.3
+    - 1.4
+    - 1.5
+    - 1.6
+    - 1.7
+    - 1.8
+    - 1.9
+    - 2
+    - 2.1
+    - 2.2
+    - 2.3
+    - 2.4
+    - 2.5
+    - 2.5
+    - 2.5
+    m_consumableFactor: 1
+--- !u!114 &175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 9
+  m_IsFTUESprite: 0
+  m_cost: 0
+  m_costRedRings: 0
+  m_sortWeighting: 1
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.46796656, b: 0, a: 1}
+  m_secondaryColour: {r: 1, g: 0.79237527, b: 0.10196078, a: 0.85882354}
+  DropRate: 11
+  NameStringIdentifier: 350009758
+  AbilityStringIdentifier: -170699755
+  m_displayImageChild: {fileID: 21300000, guid: 91603a15ce2cf9140b21a1b2d016ffa0, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: 35fd26bfe83cd9f49991c2538eab0881, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: ba6164a4239d6204d8326f990e2832c4, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: 58020000
+--- !u!114 &177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84058e4996e93cc03e3855927659fed4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 3
+--- !u!114 &178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 245
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1007
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0, b: 0.43454027, a: 1}
+  m_secondaryColour: {r: 0.6465018, g: 0, b: 0.84705883, a: 1}
+  DropRate: 10
+  NameStringIdentifier: -1737175590
+  AbilityStringIdentifier: 242985322
+  m_displayImage: {fileID: 21300000, guid: 5118b9e994afd34499f772cc19fb5990, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 1
+--- !u!114 &179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 32}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 0.33793116, b: 1, a: 1}
+  m_secondaryColour: {r: 0.36764705, g: 0.8168357, b: 1, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 570656311
+  AbilityStringIdentifier: -295992849
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 33}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 2300000046000000640000008c000000aa0000000401000040010000720100001c020000ee020000b60300004605000008070000fc080000800c0000
+  m_consumableSellPrices:
+--- !u!114 &181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 33}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  - 160%
+  - 170%
+  - 180%
+  - 190%
+  - 200%
+  m_consumableEffectString: 0%
+--- !u!114 &182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 33}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f63ad3980f58bbb65d75d3c33464080b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    m_consumableFactor: 0
+--- !u!114 &183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 33}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 6
+  m_IsFTUESprite: 0
+  m_cost: 0
+  m_costRedRings: 0
+  m_sortWeighting: 8
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.37905693, g: 0, b: 0.8455882, a: 1}
+  m_secondaryColour: {r: 1, g: 0.21323532, b: 0.58762676, a: 1}
+  DropRate: 11
+  NameStringIdentifier: 1144236224
+  AbilityStringIdentifier: -2006208744
+  m_displayImageChild: {fileID: 21300000, guid: 9ec60646f39d2f049a2cd88445e8057d, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: 65e8c429d3159024c978053b79e83cac, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: 081a92b7c17725446bd24166ce60eb58, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 34}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.6413793, b: 0, a: 1}
+  m_secondaryColour: {r: 0, g: 1, b: 0.83448267, a: 0.50980395}
+  DropRate: 1
+  NameStringIdentifier: -958026228
+  AbilityStringIdentifier: 1310829805
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 35}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c70efdcf3ca2473980a51a3e2b40d169, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &186
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 35}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.8622718, b: 0.28676468, a: 0.34509805}
+  m_secondaryColour: {r: 1, g: 0.6, b: 0, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 1295920724
+  AbilityStringIdentifier: -2124011124
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &187
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 36}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 2300000046000000640000008c000000aa0000000401000040010000720100001c020000ee020000b60300004605000008070000fc080000800c0000
+  m_consumableSellPrices:
+--- !u!114 &188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 36}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 10%
+  - 20%
+  - 30%
+  - 40%
+  - 50%
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  m_consumableEffectString: 0%
+--- !u!114 &189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 36}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79e24f8485d1b9ddf7125a42db6318e2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0.65
+    - 1.3
+    - 1.95
+    - 2.6
+    - 3.25
+    - 3.9
+    - 4.55
+    - 5.2
+    - 5.85
+    - 6.5
+    - 7.15
+    - 7.8
+    - 8.45
+    - 9.1
+    - 9.75
+    m_consumableFactor: 0
+--- !u!114 &190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 36}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 5
+  m_IsFTUESprite: 0
+  m_cost: 0
+  m_costRedRings: 0
+  m_sortWeighting: 9
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.2689655, b: 0, a: 0.5529412}
+  m_secondaryColour: {r: 1, g: 0.6410508, b: 0.16862744, a: 0.5921569}
+  DropRate: 11
+  NameStringIdentifier: 406387866
+  AbilityStringIdentifier: 1279832366
+  m_displayImageChild: {fileID: 21300000, guid: d5c0ec6a94ce55b449b3ab2cc174a8ef, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: d148ae7738a778e4488df0dce7f76a4a, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: a90ea2b631ce108469ab60cc40ea2584, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 37}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c70efdcf3ca2473980a51a3e2b40d169, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 37}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.8622718, b: 0.28676468, a: 0.34509805}
+  m_secondaryColour: {r: 1, g: 0.6, b: 0, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -2096665029
+  AbilityStringIdentifier: 756937677
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 38}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a41ac0799d9c66594ee1ad30657b4e5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_numRescues: 3
+--- !u!114 &194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 38}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.37905693, g: 0, b: 0.8455882, a: 1}
+  m_secondaryColour: {r: 1, g: 0.21323532, b: 0.58762676, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 2003664371
+  AbilityStringIdentifier: 1903338439
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 39}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: 96000000
+--- !u!114 &196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 39}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84058e4996e93cc03e3855927659fed4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 2
+--- !u!114 &197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 39}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 246
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1008
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.86350965, g: 0, b: 1, a: 1}
+  m_secondaryColour: {r: 0.37905693, g: 0, b: 0.8455882, a: 1}
+  DropRate: 10
+  NameStringIdentifier: 1319805563
+  AbilityStringIdentifier: -660224309
+  m_displayImage: {fileID: 21300000, guid: ae7a2cc5a5dc36243a7cca79d165993c, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 40}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 320000005a00000078000000a0000000c80000002c0100005e0100009a01000044020000520300004c040000dc050000d0070000c4090000ac0d0000
+  m_consumableSellPrices:
+--- !u!114 &199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 40}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 10%
+  - 20%
+  - 30%
+  - 40%
+  - 50%
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  m_consumableEffectString: 0%
+--- !u!114 &200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 40}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e14a051b9246e9e871b23dfd4a64767, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0.65
+    - 1.3
+    - 1.95
+    - 2.6
+    - 3.25
+    - 3.9
+    - 4.55
+    - 5.2
+    - 5.85
+    - 6.5
+    - 7.15
+    - 7.8
+    - 8.45
+    - 9.1
+    - 9.75
+    m_consumableFactor: 0
+--- !u!114 &201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 40}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 7
+  m_IsFTUESprite: 0
+  m_cost: 0
+  m_costRedRings: 0
+  m_sortWeighting: 4
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.21169925, g: 1, b: 0, a: 1}
+  m_secondaryColour: {r: 0, g: 1, b: 0.7743733, a: 1}
+  DropRate: 5
+  NameStringIdentifier: -1586128391
+  AbilityStringIdentifier: 136229564
+  m_displayImageChild: {fileID: 21300000, guid: c7cf147076c16b643a3a2afdf04c30c8, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: c04838c0b57189d4e8cebb36a08ac8ae, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: 911498c7f91931a4c992fcf010fcc4c4, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 41}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: d0070000
+--- !u!114 &203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 41}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6278a29a5a273e4ba5031869abb7797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 3
+--- !u!114 &204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 41}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 241
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 1003
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 0.33983278, b: 1, a: 0.76862746}
+  m_secondaryColour: {r: 0, g: 0.7931032, b: 1, a: 1}
+  DropRate: 30
+  NameStringIdentifier: 238246919
+  AbilityStringIdentifier: 1514344883
+  m_displayImage: {fileID: 21300000, guid: 7387202be02bc2842852fd5157782d27, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 2
+--- !u!114 &205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 42}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: fa000000
+--- !u!114 &206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 42}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a134e77f83f7ed2d0403e5623515e07, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 42}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 240
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 1999
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.2352941, g: 0.525355, b: 1, a: 0.76862746}
+  m_secondaryColour: {r: 0.58823526, g: 0.8636918, b: 1, a: 1}
+  DropRate: 0
+  NameStringIdentifier: 944946416
+  AbilityStringIdentifier: -200623320
+  m_displayImage: {fileID: 21300000, guid: 9a18c463b2fc95b438f498b8c99f6df9, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 9a18c463b2fc95b438f498b8c99f6df9, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 43}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a41ac0799d9c66594ee1ad30657b4e5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_numRescues: 1
+--- !u!114 &209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 43}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.37905693, g: 0, b: 0.8455882, a: 1}
+  m_secondaryColour: {r: 1, g: 0.21323532, b: 0.58762676, a: 1}
+  DropRate: 1
+  NameStringIdentifier: 658060101
+  AbilityStringIdentifier: -1342361180
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 1e0000003c0000005a0000007800000096000000f00000002c0100005e010000f4010000bc0200008403000014050000a406000098080000b80b0000
+  m_consumableSellPrices:
+--- !u!114 &211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  - 160%
+  - 170%
+  - 180%
+  - 190%
+  - 200%
+  - 200%
+  - 200%
+  m_consumableEffectString: 0%
+--- !u!114 &212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5debd0a74e0c5c2339667ebc07906a6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 20
+    - 20
+    m_consumableFactor: 0
+--- !u!114 &213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 44}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 2
+  m_IsFTUESprite: 0
+  m_cost: 0
+  m_costRedRings: 1
+  m_sortWeighting: 6
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.42896938, g: 1, b: 0, a: 1}
+  m_secondaryColour: {r: 0.022058845, g: 1, b: 0.8051408, a: 1}
+  DropRate: 15
+  NameStringIdentifier: -337026077
+  AbilityStringIdentifier: 665936955
+  m_displayImageChild: {fileID: 21300000, guid: f1113bc2ead160845b88e3ab99914916, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: 59f83189486cc15438846e405225ed43, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: d3368b92b8b789e4d937f07e1c51535c, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 45}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: bc020000
+--- !u!114 &215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 45}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bd952b1b53ebdc3614100a69e801554, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 0.75
+--- !u!114 &216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 45}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 248
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 1001
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.5013927, b: 0, a: 1}
+  m_secondaryColour: {r: 1, g: 0.7855153, b: 0, a: 1}
+  DropRate: 10
+  NameStringIdentifier: 1430837552
+  AbilityStringIdentifier: -755779263
+  m_displayImage: {fileID: 21300000, guid: 956d55c79bc95704f8ce9612dd95d880, type: 2}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 1
+--- !u!114 &217
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 46}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: c8000000
+--- !u!114 &218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 46}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bd952b1b53ebdc3614100a69e801554, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 0.5
+--- !u!114 &219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 46}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 249
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 1002
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.68523675, b: 0, a: 1}
+  m_secondaryColour: {r: 1, g: 0.91922003, b: 0, a: 1}
+  DropRate: 10
+  NameStringIdentifier: -868120438
+  AbilityStringIdentifier: 1274734843
+  m_displayImage: {fileID: 21300000, guid: bb21ab27d95f43f47b3123eb73e5f98c, type: 2}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 0
+--- !u!114 &220
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 47}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9805005ffccc28eb3bb31c8191549f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 47}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0.3241377, g: 0, b: 1, a: 1}
+  m_secondaryColour: {r: 0.81926984, g: 0.4044118, b: 1, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -2143807842
+  AbilityStringIdentifier: 1271900790
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 48}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: 58020000
+--- !u!114 &223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 48}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 508d0632e54b084c3027bd5fa28d166b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_numRevives: 2
+--- !u!114 &224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 48}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 251
+  m_IsFTUESprite: 1
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1013
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 0.5862067, b: 1, a: 1}
+  m_secondaryColour: {r: 0.46274507, g: 0.96857285, b: 1, a: 1}
+  DropRate: 25
+  NameStringIdentifier: -1669239645
+  AbilityStringIdentifier: -923721449
+  m_displayImage: {fileID: 21300000, guid: 6ef3f7a3eee5c7747ba6809aab1a61fd, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 1
+--- !u!114 &225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 49}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices:
+  m_consumableSellPrices: c8000000
+--- !u!114 &226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 49}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: daf5b470a95ca347eecc7c416645f689, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    m_consumableFactor: 0.25
+--- !u!114 &227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 49}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 255
+  m_IsFTUESprite: 0
+  m_cost: 5
+  m_costRedRings: 0
+  m_sortWeighting: 1011
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 0.42171612, b: 0.78039217, a: 0.7921569}
+  m_secondaryColour: {r: 0, g: 1, b: 0.8245125, a: 1}
+  DropRate: 10
+  NameStringIdentifier: -1155352428
+  AbilityStringIdentifier: 1822928504
+  m_displayImage: {fileID: 21300000, guid: fe2ef2a8cd3ba854296e3ee7a8abcecd, type: 2}
+  m_buttonImage: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_SpriteRank: 0
+--- !u!114 &228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 50}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b5e79327b44e0b5064d0408bf709b40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableSellPrices: 2300000046000000640000008c000000aa0000000401000040010000720100001c020000ee020000b60300004605000008070000fc080000800c0000
+  m_consumableSellPrices:
+--- !u!114 &229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 50}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4ad068de4fe634f8a41991121df192, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_durableEffectStrings:
+  - 10%
+  - 20%
+  - 30%
+  - 40%
+  - 50%
+  - 60%
+  - 70%
+  - 80%
+  - 90%
+  - 100%
+  - 110%
+  - 120%
+  - 130%
+  - 140%
+  - 150%
+  - 150%
+  - 150%
+  m_consumableEffectString: 0%
+--- !u!114 &230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 50}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c92bf8cf4761881a5263bf49ff54c40, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_behaviourValues:
+    m_durableLevelFactors:
+    - 1
+    - 1.5
+    - 2
+    - 2.5
+    - 3
+    - 3.5
+    - 4
+    - 4.5
+    - 5
+    - 5.5
+    - 6
+    - 6.5
+    - 7
+    - 7.5
+    - 8
+    - 8
+    - 8
+    m_consumableFactor: 0
+--- !u!114 &231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 50}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1e0159b854fa7104ed5c0c6439b9797, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 1
+  m_uniqueId: 10
+  m_IsFTUESprite: 1
+  m_cost: 0
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 0, g: 0.33793116, b: 1, a: 1}
+  m_secondaryColour: {r: 0.36764705, g: 0.8168357, b: 1, a: 1}
+  DropRate: 11
+  NameStringIdentifier: 1592871452
+  AbilityStringIdentifier: -1794705676
+  m_displayImageChild: {fileID: 21300000, guid: bd888871c6684c94dba6ebc3cd72c612, type: 2}
+  m_displayImageTeen: {fileID: 21300000, guid: a4e96f48c70ad23439d3986360dfb98d, type: 2}
+  m_displayImageAdult: {fileID: 21300000, guid: cfe313b7ffa619547a01b7a672474bb4, type: 2}
+  m_buttonImageChild: {fileID: 0}
+  m_buttonImageTeen: {fileID: 0}
+  m_buttonImageAdult: {fileID: 0}
+  m_firstEvolveAwardedXP: 70
+  m_secondEvolveAwardedXP: 100
+  m_maxLevelAwardedXP: 150
+  m_teenEvolveRecipe:
+  - m_type: 0
+    m_level: 0
+  - m_type: 0
+    m_level: 0
+  - m_type: 1
+    m_level: 0
+  m_adultEvolveRecipe:
+  - m_type: 0
+    m_level: 4
+  - m_type: 0
+    m_level: 4
+  - m_type: 1
+    m_level: 0
+--- !u!114 &232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 51}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b60a34fee343d806f6c6f2ebe4847cf3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 51}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaf59fb145d26b99d36cf678ecc1ed2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_isEnabledInGame: 0
+  m_uniqueId: -1
+  m_IsFTUESprite: 0
+  m_cost: 10
+  m_costRedRings: 0
+  m_sortWeighting: 0
+  m_effectPrefab: {fileID: 114047454744099137, guid: 6b2fd2e20408fc442b199c4e0e40dc01, type: 2}
+  m_primaryColour: {r: 1, g: 0.9724138, b: 0, a: 1}
+  m_secondaryColour: {r: 0.42647058, g: 0.42647058, b: 0.42647058, a: 1}
+  DropRate: 1
+  NameStringIdentifier: -1551273603
+  AbilityStringIdentifier: 1946970001
+  m_displayImage: {fileID: 0}
+  m_buttonImage: {fileID: 0}
+  m_SpriteRank: 0

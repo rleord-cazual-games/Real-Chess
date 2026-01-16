@@ -1,0 +1,3903 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!104 &32
+RenderSettings:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientEquatorColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientGroundColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1}
+--- !u!157 &33
+LightmapSettings:
+  serializedVersion: 9
+  m_ObjectHideFlags: 0
+  m_GIWorkflowMode: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_TemporalCoherenceThreshold: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 8
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_TextureWidth: 1024
+    m_TextureHeight: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_FinalGather: 0
+    m_FinalGatherFiltering: 1
+    m_FinalGatherRayCount: 256
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 0
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 500
+    m_PVRBounces: 2
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVRFilteringMode: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 5
+    m_PVRFilteringGaussRadiusAO: 2
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+  m_LightingDataAsset: {fileID: 112000000, guid: cc64ef2b9d8a31740889b26955054e9e, type: 2}
+  m_ShadowMaskMode: 2
+--- !u!1 &1
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 52}
+  - component: {fileID: 34}
+  - component: {fileID: 81}
+  - component: {fileID: 79}
+  m_Layer: 14
+  m_Name: Hint [Label]
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &2
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 53}
+  - component: {fileID: 35}
+  - component: {fileID: 82}
+  m_Layer: 14
+  m_Name: Active
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &3
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 54}
+  - component: {fileID: 36}
+  - component: {fileID: 83}
+  m_Layer: 14
+  m_Name: Pressed
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &4
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 55}
+  - component: {fileID: 85}
+  - component: {fileID: 29}
+  - component: {fileID: 86}
+  - component: {fileID: 84}
+  m_Layer: 14
+  m_Name: Merchandise Store [Button]
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &5
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 56}
+  - component: {fileID: 37}
+  - component: {fileID: 88}
+  - component: {fileID: 87}
+  m_Layer: 14
+  m_Name: Merchandise
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &6
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 57}
+  - component: {fileID: 38}
+  - component: {fileID: 91}
+  - component: {fileID: 90}
+  - component: {fileID: 89}
+  m_Layer: 10
+  m_Name: Honeycomb
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &7
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 58}
+  - component: {fileID: 39}
+  - component: {fileID: 93}
+  - component: {fileID: 92}
+  m_Layer: 14
+  m_Name: Merchandise Logo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &8
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 59}
+  - component: {fileID: 40}
+  - component: {fileID: 95}
+  - component: {fileID: 94}
+  m_Layer: 10
+  m_Name: Title [Label]
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &9
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 60}
+  - component: {fileID: 96}
+  - component: {fileID: 97}
+  - component: {fileID: 98}
+  m_Layer: 10
+  m_Name: Event Scroll
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &10
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 61}
+  - component: {fileID: 30}
+  m_Layer: 10
+  m_Name: Transition Root (Bottom)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &11
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 62}
+  m_Layer: 10
+  m_Name: Content Root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &12
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 63}
+  - component: {fileID: 100}
+  - component: {fileID: 99}
+  m_Layer: 10
+  m_Name: Event Panel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &13
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 28}
+  - component: {fileID: 102}
+  - component: {fileID: 101}
+  m_Layer: 0
+  m_Name: EventThemeController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &14
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 64}
+  - component: {fileID: 41}
+  - component: {fileID: 103}
+  m_Layer: 10
+  m_Name: Gold  Divider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &15
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 65}
+  - component: {fileID: 42}
+  - component: {fileID: 104}
+  - component: {fileID: 105}
+  m_Layer: 14
+  m_Name: Shadow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &16
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 66}
+  - component: {fileID: 43}
+  - component: {fileID: 107}
+  - component: {fileID: 106}
+  m_Layer: 10
+  m_Name: Bottom HUD
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &17
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 67}
+  m_Layer: 10
+  m_Name: Audio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &18
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 68}
+  - component: {fileID: 44}
+  - component: {fileID: 110}
+  - component: {fileID: 109}
+  - component: {fileID: 108}
+  - component: {fileID: 80}
+  m_Layer: 14
+  m_Name: Text [Label]
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &19
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 69}
+  - component: {fileID: 45}
+  - component: {fileID: 111}
+  m_Layer: 14
+  m_Name: Gloss
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &20
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 70}
+  - component: {fileID: 46}
+  - component: {fileID: 112}
+  m_Layer: 14
+  m_Name: Disabled
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &21
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 71}
+  - component: {fileID: 47}
+  - component: {fileID: 113}
+  - component: {fileID: 114}
+  m_Layer: 10
+  m_Name: Top Content
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &22
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 72}
+  - component: {fileID: 51}
+  - component: {fileID: 117}
+  - component: {fileID: 78}
+  - component: {fileID: 115}
+  - component: {fileID: 118}
+  - component: {fileID: 119}
+  - component: {fileID: 116}
+  - component: {fileID: 120}
+  m_Layer: 10
+  m_Name: Events
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &23
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 73}
+  - component: {fileID: 121}
+  m_Layer: 10
+  m_Name: Positive
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &24
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 74}
+  - component: {fileID: 31}
+  m_Layer: 10
+  m_Name: Transition Root (Top)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &25
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 75}
+  - component: {fileID: 48}
+  - component: {fileID: 122}
+  m_Layer: 10
+  m_Name: Divider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &26
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 76}
+  - component: {fileID: 49}
+  - component: {fileID: 124}
+  - component: {fileID: 123}
+  m_Layer: 14
+  m_Name: Stroke
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &27
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 77}
+  - component: {fileID: 50}
+  - component: {fileID: 127}
+  - component: {fileID: 126}
+  - component: {fileID: 125}
+  m_Layer: 14
+  m_Name: Merchandise Banner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &28
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 13}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 72}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!95 &29
+Animator:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d6ab7829d6904e4499d39fbf0f32c32d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 1
+  m_LinearVelocityBlending: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+--- !u!95 &30
+Animator:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 10}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 65470c38edcc4fa489f7145b3fcddd46, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+--- !u!95 &31
+Animator:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7a1fb9d4197f0d74e9a6bcaf0fe48b83, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+--- !u!222 &34
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+--- !u!222 &35
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+--- !u!222 &36
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+--- !u!222 &37
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+--- !u!222 &38
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+--- !u!222 &39
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+--- !u!222 &40
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+--- !u!222 &41
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 14}
+--- !u!222 &42
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 15}
+--- !u!222 &43
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 16}
+--- !u!222 &44
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+--- !u!222 &45
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 19}
+--- !u!222 &46
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 20}
+--- !u!222 &47
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+--- !u!222 &48
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+--- !u!222 &49
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+--- !u!222 &50
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+--- !u!223 &51
+Canvas:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_RenderMode: 1
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 0
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!224 &52
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 544, y: -108, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 55}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -4, y: -108}
+  m_SizeDelta: {x: 390, y: 72}
+  m_Pivot: {x: 1, y: 0.5}
+--- !u!224 &53
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 348, y: 32, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 55}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -200, y: 32}
+  m_SizeDelta: {x: 340, y: 180}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &54
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 348, y: 32, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 55}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -200, y: 32}
+  m_SizeDelta: {x: 340, y: 180}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &55
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 106.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 77}
+  - {fileID: 52}
+  - {fileID: 65}
+  - {fileID: 53}
+  - {fileID: 54}
+  - {fileID: 70}
+  - {fileID: 69}
+  - {fileID: 68}
+  m_Father: {fileID: 66}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -16}
+  m_SizeDelta: {x: 1096, y: 300}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &56
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 55, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 77}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 55, y: 0}
+  m_SizeDelta: {x: 256, y: 256}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &57
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 122.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 66}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &58
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_LocalRotation: {x: 0, y: 0, z: 0.043619394, w: 0.99904823}
+  m_LocalPosition: {x: -288, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 77}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -5.000001}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 260, y: 0}
+  m_SizeDelta: {x: 476, y: 240}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &59
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1464.6666, y: -318, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 71}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 50, y: 42}
+  m_SizeDelta: {x: -100, y: 120}
+  m_Pivot: {x: 0, y: 0}
+--- !u!224 &60
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 15, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 63}
+  m_Father: {fileID: 62}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 15.000019}
+  m_SizeDelta: {x: 0, y: -750}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &61
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 10}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -1138, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 66}
+  m_Father: {fileID: 62}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 0, y: -2}
+  m_SizeDelta: {x: 0, y: 400}
+  m_Pivot: {x: 0.5, y: 0}
+--- !u!224 &62
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 11}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 60}
+  - {fileID: 74}
+  - {fileID: 61}
+  - {fileID: 67}
+  m_Father: {fileID: 72}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &63
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 12}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 761, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 60}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 48, y: 152}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!224 &64
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 14}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -348, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 71}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 0, y: 12}
+  m_SizeDelta: {x: 0, y: 58}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &65
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 15}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 351, y: 27.99997, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 55}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 351, y: 27.99997}
+  m_SizeDelta: {x: -726, y: -92}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &66
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 16}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 2.0000167, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 57}
+  - {fileID: 55}
+  - {fileID: 75}
+  m_Father: {fileID: 61}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 0, y: 2.0000167}
+  m_SizeDelta: {x: 0, y: 245}
+  m_Pivot: {x: 0.5, y: 0}
+--- !u!224 &67
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 17}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 73}
+  m_Father: {fileID: 62}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -1.9073486E-06}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &68
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 348, y: 34, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 55}
+  m_RootOrder: 7
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 348, y: 34}
+  m_SizeDelta: {x: -788, y: -132}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &69
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 19}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 348, y: 72.00005, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 55}
+  m_RootOrder: 6
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 348, y: -2.9999454}
+  m_SizeDelta: {x: -780, y: -70}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &70
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 20}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 348, y: 32, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 55}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -200, y: 32}
+  m_SizeDelta: {x: 340, y: 180}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &71
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 59}
+  - {fileID: 64}
+  m_Father: {fileID: 74}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 360}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!224 &72
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 320, y: 240, z: 0}
+  m_LocalScale: {x: 0.2112676, y: 0.2112676, z: 0.2112676}
+  m_Children:
+  - {fileID: 28}
+  - {fileID: 62}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 320, y: 240}
+  m_SizeDelta: {x: 3029.3333, y: 2272}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &73
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 67}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -1.9073486E-06}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &74
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1136, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 71}
+  m_Father: {fileID: 62}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 380}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!224 &75
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 225, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 66}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: -20}
+  m_SizeDelta: {x: 0, y: 58}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &76
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 77}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &77
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 76}
+  - {fileID: 56}
+  - {fileID: 58}
+  m_Father: {fileID: 55}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!225 &78
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 0
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!114 &79
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0d01f691495b570bf03c96dece52b09, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_stringID: -1113560164
+--- !u!114 &80
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0d01f691495b570bf03c96dece52b09, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_stringID: 1029854695
+--- !u!114 &81
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 708705254, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.5}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 9d085b183969d1544ab924419300472f, type: 3}
+    m_FontSize: 42
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 24
+    m_MaxSize: 42
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: Official Merchandise!
+--- !u!114 &82
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: a96367d459df3f1409b3e33885538f31, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &83
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: 14f1ebe02d16bbc409cb1dcedcea54ee, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &84
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f581aeaeda723e2dad717cc78928893, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_propertiesToExpose:
+  - m_url
+  - m_active
+  m_objectIdentifier: MerchandiseButton_EventsMenu
+--- !u!114 &85
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1392445389, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Navigation:
+    m_Mode: 3
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 3
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 21300000, guid: 14f1ebe02d16bbc409cb1dcedcea54ee, type: 2}
+    m_PressedSprite: {fileID: 21300000, guid: 14f1ebe02d16bbc409cb1dcedcea54ee, type: 2}
+    m_DisabledSprite: {fileID: 21300000, guid: ca87adf42de0ade41bbbafd25f60630b, type: 2}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Normal
+    m_PressedTrigger: Pressed
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 0}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 86}
+        m_MethodName: Click
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 121}
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_TypeName: UnityEngine.UI.Button+ButtonClickedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+--- !u!114 &86
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70b71d8008117477bfbc3b601063d013, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_active: 1
+  m_forceActiveInEditor: 1
+  m_url: http://sonicmerchandise.com/product-category/sonic-boom/
+--- !u!114 &87
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 843be2c086f340ff67b05b3509c708fd, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 0.25}
+  m_EffectDistance: {x: 4, y: -4}
+  m_UseGraphicAlpha: 1
+--- !u!114 &88
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: 8ea617c77af8fc04b995c015e1553bee, type: 2}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &89
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a37b2313a2e5e5210b4ab974d9cf208, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_requiredFeature: 17
+--- !u!114 &90
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 300c1ed08b42df396608965426224366, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_start: {r: 0.078431375, g: 0.16862746, b: 0.2901961, a: 1}
+  m_end: {r: 0.03529412, g: 0.078431375, b: 0.16470589, a: 1}
+  m_direction: {x: 0, y: 1}
+  m_offset: 0
+  m_scale: 1
+--- !u!114 &91
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: 90755e6bac83b8045887a9450471370e, type: 2}
+  m_Type: 2
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &92
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 843be2c086f340ff67b05b3509c708fd, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 0.25}
+  m_EffectDistance: {x: 8, y: -8}
+  m_UseGraphicAlpha: 1
+--- !u!114 &93
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: e6ed90d21bc85714c872454e721dd5b4, type: 2}
+  m_Type: 0
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &94
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eecd49bafb8350721ca1e861047ea36, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  source:
+    mTarget: {fileID: 119}
+    mName: EventMenuTitle
+  target:
+    mTarget: {fileID: 95}
+    mName: text
+  direction: 0
+  update: 1
+  editMode: 1
+--- !u!114 &95
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 708705254, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.3287197, g: 0.49632105, b: 0.67058825, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 9d085b183969d1544ab924419300472f, type: 3}
+    m_FontSize: 60
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 20
+    m_MaxSize: 60
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
+    m_LineSpacing: 0.8
+  m_Text: 5 tickets available. Next ticket in 3:45
+--- !u!114 &96
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1367256648, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Content: {fileID: 63}
+  m_Horizontal: 0
+  m_Vertical: 1
+  m_MovementType: 1
+  m_Elasticity: 0.1
+  m_Inertia: 1
+  m_DecelerationRate: 0.135
+  m_ScrollSensitivity: 1
+  m_Viewport: {fileID: 0}
+  m_HorizontalScrollbar: {fileID: 0}
+  m_VerticalScrollbar: {fileID: 0}
+  m_HorizontalScrollbarVisibility: 0
+  m_VerticalScrollbarVisibility: 0
+  m_HorizontalScrollbarSpacing: 0
+  m_VerticalScrollbarSpacing: 0
+  m_OnValueChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.ScrollRect+ScrollRectEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+--- !u!114 &97
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4da76c4984c573219e010b59de601b8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_refreshTime: 0.5
+  m_dragDistance: 128
+  m_onRefresh:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 119}
+        m_MethodName: PullDownRefresh
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_dragMargin: 0.2
+--- !u!114 &98
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b9e331ce528f31f0b92afab21461a49, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &99
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 12}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1741964061, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_HorizontalFit: 2
+  m_VerticalFit: 2
+--- !u!114 &100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 12}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1297475563, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Padding:
+    m_Left: 24
+    m_Right: 24
+    m_Top: 24
+    m_Bottom: 128
+  m_ChildAlignment: 1
+  m_Spacing: 32
+  m_ChildForceExpandWidth: 0
+  m_ChildForceExpandHeight: 0
+  m_ChildControlWidth: 1
+  m_ChildControlHeight: 1
+--- !u!114 &101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 13}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f581aeaeda723e2dad717cc78928893, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_propertiesToExpose: []
+  m_objectIdentifier: EventThemeController
+--- !u!114 &102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 13}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d979278b9ec8c69ca5f3a383301dd18, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_enableThemePreview: 1
+  m_overideThemeId: scorechaser
+  m_eventThemes:
+  - m_name: Default Event Theme
+    m_themeId: default
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0, g: 0.054901965, b: 0.13333334, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.22966376, g: 0.2986035, b: 0.52913076, a: 1}
+        m_banner_startColour: {r: 0.14117648, g: 0.27450982, b: 0.45882356, a: 1}
+        m_banner_endColour: {r: 0.13481009, g: 0.21110201, b: 0.40328503, a: 1}
+        m_banner_insetColour: {r: 0.11372549, g: 0.2, b: 0.3647059, a: 1}
+        m_banner_textColour: {r: 0.65882355, g: 0.8392157, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.08560189, g: 0.20667365, b: 0.42206192, a: 1}
+        m_banner_textSecondaryColour: {r: 0.51344633, g: 0.6822076, b: 0.8522519, a: 1}
+        m_banner_textTertiaryColour: {r: 0.7019608, g: 0.7019608, b: 0.7019608, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.050980397, g: 0.13333334, b: 0.2392157, a: 1}
+        m_banner_background_EndColour: {r: 0.050980397, g: 0.13333334, b: 0.2392157, a: 1}
+        m_banner_typeColour: {r: 0.29171583, g: 0.6377614, b: 0.89975077, a: 1}
+        m_banner_startColour: {r: 0.1254902, g: 0.42352942, b: 0.7254902, a: 1}
+        m_banner_endColour: {r: 0.47843137, g: 0.76862746, b: 0.9490196, a: 1}
+        m_banner_insetColour: {r: 0.1254902, g: 0.42352945, b: 0.7254902, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.15294118, g: 0.23137255, b: 0.39215687, a: 1}
+        m_banner_textSecondaryColour: {r: 0.09019608, g: 0.105882354, b: 0.26666668, a: 1}
+        m_banner_textTertiaryColour: {r: 0.70980394, g: 0.871473, b: 1, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.050980397, g: 0.13333334, b: 0.2392157, a: 1}
+        m_banner_background_EndColour: {r: 0.03137255, g: 0.07450981, b: 0.16470589, a: 1}
+        m_banner_typeColour: {r: 0.2901961, g: 0.6392157, b: 0.8980393, a: 1}
+        m_banner_startColour: {r: 0.1254902, g: 0.42352945, b: 0.7254902, a: 1}
+        m_banner_endColour: {r: 0.4784314, g: 0.7686275, b: 0.9490197, a: 1}
+        m_banner_insetColour: {r: 0.1254902, g: 0.42352945, b: 0.7254902, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.15294118, g: 0.23137255, b: 0.39215687, a: 1}
+        m_banner_textSecondaryColour: {r: 0.09019608, g: 0.10588236, b: 0.26666668, a: 1}
+        m_banner_textTertiaryColour: {r: 0.70980394, g: 0.871473, b: 1, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.15032326, g: 0.21803498, b: 0.376966, a: 1}
+        m_banner_startColour: {r: 0.12518388, g: 0.18889648, b: 0.29844657, a: 1}
+        m_banner_endColour: {r: 0.12696953, g: 0.16558401, b: 0.28954607, a: 1}
+        m_banner_insetColour: {r: 0.098797165, g: 0.13603553, b: 0.22621325, a: 1}
+        m_banner_textColour: {r: 0.6, g: 0.80392164, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.4431373, g: 0.61960787, b: 0.8235295, a: 1}
+        m_banner_textTertiaryColour: {r: 0.60335726, g: 0.60335726, b: 0.60335726, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 0
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.16470589, g: 0.36078432, b: 0.6, a: 1}
+        m_banner_startColour: {r: 0.043137256, g: 0.13333334, b: 0.3529412, a: 1}
+        m_banner_endColour: {r: 0.11372549, g: 0.28235295, b: 0.49803922, a: 1}
+        m_banner_insetColour: {r: 0.07058824, g: 0.13725491, b: 0.30980393, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.14495586, g: 0.01285119, b: 0.23429577, a: 1}
+        m_banner_textSecondaryColour: {r: 0.29411766, g: 0.4039216, b: 0.62352943, a: 1}
+        m_banner_textTertiaryColour: {r: 0.47843137, g: 0.76862746, b: 0.9490196, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.03137255, g: 0.07450981, b: 0.16470589, a: 1}
+        m_page_background_endColour: {r: 0.05490196, g: 0.25490198, b: 0.49803922, a: 1}
+        m_page_header_StartColour: {r: 0.14901961, g: 0.39215687, b: 0.81960785, a: 1}
+        m_page_header_EndColour: {r: 0.29411766, g: 0.58431375, b: 0.8666667, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.03137255, g: 0.07450981, b: 0.16470589, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.043137256, g: 0.13333334, b: 0.3529412, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.1137255, g: 0.28235295, b: 0.49803925, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.7386613, g: 0.8950785, b: 0.99943703, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 1, g: 0.99997437, b: 0.9999913, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.17254902, g: 0.36078432, b: 0.627451, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.019607844, g: 0.05490196, b: 0.14901961, a: 1}
+  - m_name: Score Chaser Event
+    m_themeId: scorechaser
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0, g: 0.054901965, b: 0.13333334, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.5019608, g: 0.26666668, b: 0.6901961, a: 1}
+        m_banner_startColour: {r: 0.5008327, g: 0.26687813, b: 0.68994457, a: 1}
+        m_banner_endColour: {r: 0.34905452, g: 0.06629864, b: 0.5344128, a: 1}
+        m_banner_insetColour: {r: 0.34901962, g: 0.06666667, b: 0.53333336, a: 1}
+        m_banner_textColour: {r: 0.8597773, g: 0.7611263, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.2922734, g: 0.09803922, b: 0.43137255, a: 1}
+        m_banner_textSecondaryColour: {r: 0.11729192, g: 0.038445618, b: 0.17356008, a: 1}
+        m_banner_textTertiaryColour: {r: 0.7019608, g: 0.7019608, b: 0.7019608, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.2922734, g: 0.09803922, b: 0.43137255, a: 1}
+        m_page_background_endColour: {r: 0.1764706, g: 0.05698529, b: 0.25490198, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0, g: 0, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0.24224003, g: 0.07751028, b: 0.35199118, a: 1}
+        m_banner_typeColour: {r: 0.5573353, g: 0.24008173, b: 0.82973033, a: 1}
+        m_banner_startColour: {r: 0.34905452, g: 0.06629864, b: 0.5344128, a: 1}
+        m_banner_endColour: {r: 0.6542189, g: 0.35308224, b: 0.8970514, a: 1}
+        m_banner_insetColour: {r: 0.34901962, g: 0.06666667, b: 0.53333336, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.21795812, g: 0.07378244, b: 0.34912708, a: 1}
+        m_banner_textSecondaryColour: {r: 0.8588236, g: 0.7607844, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.7965019, g: 0.68133473, b: 0.8980393, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.2922734, g: 0.09803922, b: 0.43137255, a: 1}
+        m_page_background_endColour: {r: 0.1764706, g: 0.05698529, b: 0.25490198, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0, g: 0, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0.24224003, g: 0.07751028, b: 0.35199118, a: 1}
+        m_banner_typeColour: {r: 0.5573353, g: 0.24008173, b: 0.82973033, a: 1}
+        m_banner_startColour: {r: 0.34905452, g: 0.06629864, b: 0.5344128, a: 1}
+        m_banner_endColour: {r: 0.6542189, g: 0.35308224, b: 0.8970514, a: 1}
+        m_banner_insetColour: {r: 0.34901962, g: 0.06666667, b: 0.53333336, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.21795812, g: 0.07378244, b: 0.34912708, a: 1}
+        m_banner_textSecondaryColour: {r: 0.8588236, g: 0.7607844, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.8980393, g: 0.8730418, b: 0.44451582, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.2922734, g: 0.09803922, b: 0.43137255, a: 1}
+        m_page_background_endColour: {r: 0.1764706, g: 0.05698529, b: 0.25490198, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.1764706, g: 0.05698529, b: 0.25490198, a: 1}
+        m_banner_startColour: {r: 0.1764706, g: 0.05698529, b: 0.25490198, a: 1}
+        m_banner_endColour: {r: 0.1764706, g: 0.05698529, b: 0.25490198, a: 1}
+        m_banner_insetColour: {r: 0.1764706, g: 0.05698529, b: 0.25490198, a: 1}
+        m_banner_textColour: {r: 0.8597773, g: 0.7611263, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.642174, g: 0.571665, b: 0.7518397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.60335726, g: 0.60335726, b: 0.60335726, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.1764706, g: 0.05698529, b: 0.25490198, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.5294118, g: 0.19625865, b: 0.78431374, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 0
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.5573353, g: 0.24008173, b: 0.82973033, a: 1}
+        m_banner_startColour: {r: 0.34905452, g: 0.06629864, b: 0.5344128, a: 1}
+        m_banner_endColour: {r: 0.6542189, g: 0.35308224, b: 0.8970514, a: 1}
+        m_banner_insetColour: {r: 0.34901962, g: 0.06666667, b: 0.53333336, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.21795812, g: 0.07378244, b: 0.34912708, a: 1}
+        m_banner_textSecondaryColour: {r: 0.8588236, g: 0.7607844, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.7965019, g: 0.68133473, b: 0.8980393, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.13852477, g: 0.047214705, b: 0.22401367, a: 1}
+        m_page_background_endColour: {r: 0.24224003, g: 0.07751028, b: 0.35199118, a: 1}
+        m_page_header_StartColour: {r: 0.34905452, g: 0.06629864, b: 0.5344128, a: 1}
+        m_page_header_EndColour: {r: 0.6542189, g: 0.35308224, b: 0.8970514, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.03137255, g: 0.07450981, b: 0.16470589, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.34901962, g: 0.06666667, b: 0.53333336, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.6542189, g: 0.35308224, b: 0.8970514, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.8018534, g: 0.6934511, b: 0.8980393, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 1, g: 0.99997437, b: 0.9999913, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.6542189, g: 0.35308224, b: 0.8970514, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.21795812, g: 0.07378244, b: 0.34912708, a: 1}
+  - m_name: Eggman Christmas Event
+    m_themeId: eggman
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.054901965, b: 0.13333334, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.1764706, g: 0.22745098, b: 0.4627451, a: 1}
+        m_banner_startColour: {r: 0.10980392, g: 0.20784314, b: 0.3882353, a: 1}
+        m_banner_endColour: {r: 0.105882354, g: 0.15686275, b: 0.33333334, a: 1}
+        m_banner_insetColour: {r: 0.09019608, g: 0.14901961, b: 0.29803923, a: 1}
+        m_banner_textColour: {r: 0.6, g: 0.8039216, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.44313726, g: 0.61960787, b: 0.8235294, a: 1}
+        m_banner_textTertiaryColour: {r: 0.6431373, g: 0.6431373, b: 0.6431373, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 0.18823531, g: 0.07450981, b: 0.019607844, a: 1}
+        m_banner_background_EndColour: {r: 0.008969694, g: 0.005796652, b: 0.0037430427, a: 1}
+        m_banner_typeColour: {r: 0.1254902, g: 0.42352945, b: 0.7254902, a: 1}
+        m_banner_startColour: {r: 0.6901961, g: 0.23137257, b: 0.04705883, a: 1}
+        m_banner_endColour: {r: 0.9921569, g: 0.6784314, b: 0.15686275, a: 1}
+        m_banner_insetColour: {r: 0.5411765, g: 0.17254902, b: 0.043137256, a: 0.5}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.49803925, g: 0.20784315, b: 0.08627451, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.9127444, g: 0.7110016, b: 0.39315778, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 0.18823531, g: 0.07450981, b: 0.019607844, a: 1}
+        m_banner_background_EndColour: {r: 0.007843138, g: 0.003921569, b: 0.003921569, a: 1}
+        m_banner_typeColour: {r: 0.1254902, g: 0.42352942, b: 0.7254902, a: 1}
+        m_banner_startColour: {r: 0.6901961, g: 0.23137257, b: 0.04705883, a: 1}
+        m_banner_endColour: {r: 0.9921569, g: 0.6784314, b: 0.15686275, a: 1}
+        m_banner_insetColour: {r: 0.5411765, g: 0.17254902, b: 0.043137256, a: 0.5}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.49803925, g: 0.20784315, b: 0.08627451, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 1, g: 0.84313726, b: 0, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.14901961, g: 0.21960786, b: 0.37647063, a: 1}
+        m_banner_startColour: {r: 0.1254902, g: 0.18823531, b: 0.29803923, a: 1}
+        m_banner_endColour: {r: 0.1254902, g: 0.16470589, b: 0.2901961, a: 1}
+        m_banner_insetColour: {r: 0.098039225, g: 0.13725491, b: 0.227451, a: 1}
+        m_banner_textColour: {r: 0.6, g: 0.80392164, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.4431373, g: 0.61960787, b: 0.8235295, a: 1}
+        m_banner_textTertiaryColour: {r: 0.6431373, g: 0.6431373, b: 0.6431373, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 0
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.16470589, g: 0.36078432, b: 0.6, a: 1}
+        m_banner_startColour: {r: 0.68988466, g: 0.23048103, b: 0.04832098, a: 1}
+        m_banner_endColour: {r: 0.9934498, g: 0.6792741, b: 0.1559029, a: 1}
+        m_banner_insetColour: {r: 0.53984505, g: 0.17403024, b: 0.041747842, a: 0.5}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.49802887, g: 0.20623451, b: 0.08549653, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.9921569, g: 0.6784314, b: 0.15686275, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 1256036730056188, guid: ab0d4c952e038b548b1cf1c5c6144bb9, type: 2}
+        m_page_backgroundImage: {fileID: 21300000, guid: 2b0dbe97f105ba343a22f3c04a9f15cb, type: 2}
+        m_page_specialImageScale: 1.1
+        m_page_background_startColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_page_background_endColour: {r: 0.100962475, g: 0.04082154, b: 0.023664799, a: 1}
+        m_page_header_StartColour: {r: 0.5019608, g: 0.19607843, b: 0.03529412, a: 1}
+        m_page_header_EndColour: {r: 0.7294118, g: 0.4117647, b: 0.043137256, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.26666668, g: 0.078431375, b: 0.03529412, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.5201865, g: 0.18467322, b: 0.07557855, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.90693265, g: 0.38776565, b: 0.11801813, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.988214, g: 0.9039031, b: 0.7588641, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.77607274, g: 0.4909162, b: 0.103248924, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.26853883, g: 0.07796888, b: 0.034087203, a: 1}
+  - m_name: Eggman Winter Event
+    m_themeId: eggmanwinter
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.054901965, b: 0.13333334, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.055470645, g: 0.22308543, b: 0.69534266, a: 1}
+        m_banner_startColour: {r: 0.2841864, g: 0.28023538, b: 0.41640496, a: 1}
+        m_banner_endColour: {r: 0.88519, g: 0.88380194, b: 0.94116974, a: 1}
+        m_banner_insetColour: {r: 0.24651575, g: 0.24424657, b: 0.26728496, a: 0.5}
+        m_banner_textColour: {r: 1, g: 0.99997437, b: 0.9999913, a: 1}
+        m_banner_textEffectColour: {r: 0.6789168, g: 0.1616814, b: 0.08295646, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.7019608, g: 0.7019608, b: 0.7019608, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 0.18823531, g: 0.07450981, b: 0.019607844, a: 1}
+        m_banner_background_EndColour: {r: 0.16447291, g: 0.10528836, b: 0.06782707, a: 1}
+        m_banner_typeColour: {r: 0.1254902, g: 0.42352945, b: 0.7254902, a: 1}
+        m_banner_startColour: {r: 0.6901961, g: 0.23137257, b: 0.04705883, a: 1}
+        m_banner_endColour: {r: 0.9921569, g: 0.6784314, b: 0.15686275, a: 1}
+        m_banner_insetColour: {r: 0.5411765, g: 0.17254902, b: 0.043137256, a: 0.5}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.49803925, g: 0.20784315, b: 0.08627451, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.9960785, g: 0.80392164, b: 0, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 0.18823531, g: 0.07450981, b: 0.019607844, a: 1}
+        m_banner_background_EndColour: {r: 0.16470589, g: 0.10588236, b: 0.06666667, a: 1}
+        m_banner_typeColour: {r: 0.1254902, g: 0.42352942, b: 0.7254902, a: 1}
+        m_banner_startColour: {r: 0.6901961, g: 0.23137257, b: 0.04705883, a: 1}
+        m_banner_endColour: {r: 0.9921569, g: 0.6784314, b: 0.15686275, a: 1}
+        m_banner_insetColour: {r: 0.5411765, g: 0.17254902, b: 0.043137256, a: 0.5}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.49803925, g: 0.20784315, b: 0.08627451, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.7776979, g: 0.093077146, b: 0.018201137, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 8a675053d25d8e342802aa6e55d13f0b, type: 2}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.08235294, g: 0.18431373, b: 0.38039216, a: 1}
+        m_banner_startColour: {r: 0.6901961, g: 0.23137257, b: 0.04705883, a: 1}
+        m_banner_endColour: {r: 0.9921569, g: 0.6784314, b: 0.15686275, a: 1}
+        m_banner_insetColour: {r: 0.5411765, g: 0.17254902, b: 0.043137256, a: 0.5}
+        m_banner_textColour: {r: 0.99505126, g: 0.99502146, b: 0.99503833, a: 1}
+        m_banner_textEffectColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.60335726, g: 0.60335726, b: 0.60335726, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 0
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.16470589, g: 0.36078432, b: 0.6, a: 1}
+        m_banner_startColour: {r: 0.68988466, g: 0.23048103, b: 0.04832098, a: 1}
+        m_banner_endColour: {r: 0.9934498, g: 0.6792741, b: 0.1559029, a: 1}
+        m_banner_insetColour: {r: 0.53984505, g: 0.17403024, b: 0.041747842, a: 0.5}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.49802887, g: 0.20623451, b: 0.08549653, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.9921569, g: 0.6784314, b: 0.15686275, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 21300000, guid: 2b0dbe97f105ba343a22f3c04a9f15cb, type: 2}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_page_background_endColour: {r: 0.100962475, g: 0.04082154, b: 0.023664799, a: 1}
+        m_page_header_StartColour: {r: 0.86666673, g: 0.10980393, b: 0.20784315, a: 1}
+        m_page_header_EndColour: {r: 0.9921569, g: 0.6784314, b: 0.15686275, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.5201865, g: 0.18467322, b: 0.07557855, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.90693265, g: 0.38776565, b: 0.11801813, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.77607274, g: 0.4909162, b: 0.103248924, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.26853883, g: 0.07796888, b: 0.034087203, a: 1}
+  - m_name: Shadow Event Theme
+    m_themeId: shadow
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: c671eda83e7ce964ab43def5b90c0436, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.054901965, b: 0.13333334, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.4315576, g: 0, b: 0.06923522, a: 1}
+        m_banner_startColour: {r: 0.49803925, g: 0, b: 0.08235294, a: 1}
+        m_banner_endColour: {r: 0.31764707, g: 0, b: 0.15294118, a: 1}
+        m_banner_insetColour: {r: 0.2627451, g: 0, b: 0.12941177, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.27450982, g: 0, b: 0.09019608, a: 1}
+        m_banner_textSecondaryColour: {r: 0.7843138, g: 0.6, b: 0.6392157, a: 1}
+        m_banner_textTertiaryColour: {r: 0.52096975, g: 0.5209542, b: 0.520963, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: c671eda83e7ce964ab43def5b90c0436, type: 2}
+        m_banner_background_StartColour: {r: 0.07252489, g: 0, b: 0.041804772, a: 1}
+        m_banner_background_EndColour: {r: 0, g: 0, b: 0, a: 1}
+        m_banner_typeColour: {r: 0.49803925, g: 0, b: 0.08235294, a: 1}
+        m_banner_startColour: {r: 0.31764707, g: 0, b: 0.15294118, a: 1}
+        m_banner_endColour: {r: 0.49803922, g: 0, b: 0.08235294, a: 1}
+        m_banner_insetColour: {r: 0.2627451, g: 0, b: 0.12941177, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.2746855, g: 0, b: 0.09139767, a: 1}
+        m_banner_textSecondaryColour: {r: 0.78431374, g: 0.6, b: 0.6392157, a: 1}
+        m_banner_textTertiaryColour: {r: 0.7843138, g: 0.6, b: 0.6392157, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: c671eda83e7ce964ab43def5b90c0436, type: 2}
+        m_banner_background_StartColour: {r: 0.07058824, g: 0, b: 0.043137256, a: 1}
+        m_banner_background_EndColour: {r: 0, g: 0, b: 0, a: 1}
+        m_banner_typeColour: {r: 0.49803925, g: 0, b: 0.08235294, a: 1}
+        m_banner_startColour: {r: 0.31764707, g: 0, b: 0.15294118, a: 1}
+        m_banner_endColour: {r: 0.49803925, g: 0, b: 0.08235294, a: 1}
+        m_banner_insetColour: {r: 0.2627451, g: 0, b: 0.12941177, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.27450982, g: 0, b: 0.09019608, a: 1}
+        m_banner_textSecondaryColour: {r: 0.7843138, g: 0.6, b: 0.6392157, a: 1}
+        m_banner_textTertiaryColour: {r: 0.7843138, g: 0.6, b: 0.6392157, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.14901961, g: 0.21960786, b: 0.37647063, a: 1}
+        m_banner_startColour: {r: 0.1254902, g: 0.18823531, b: 0.29803923, a: 1}
+        m_banner_endColour: {r: 0.1254902, g: 0.16470589, b: 0.2901961, a: 1}
+        m_banner_insetColour: {r: 0.098039225, g: 0.13725491, b: 0.227451, a: 1}
+        m_banner_textColour: {r: 0.6, g: 0.80392164, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.4431373, g: 0.61960787, b: 0.8235295, a: 1}
+        m_banner_textTertiaryColour: {r: 0.6431373, g: 0.6431373, b: 0.6431373, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: c671eda83e7ce964ab43def5b90c0436, type: 2}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.16470589, g: 0.36078432, b: 0.6, a: 1}
+        m_banner_startColour: {r: 0.31764707, g: 0, b: 0.15294118, a: 1}
+        m_banner_endColour: {r: 0.49803925, g: 0, b: 0.08235294, a: 1}
+        m_banner_insetColour: {r: 0.2627451, g: 0, b: 0.12941177, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.3764706, g: 0, b: 0.039215688, a: 1}
+        m_banner_textSecondaryColour: {r: 0.9843137, g: 0.37254903, b: 0.45490196, a: 1}
+        m_banner_textTertiaryColour: {r: 0.9739067, g: 0.6912317, b: 0.73591155, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 21300000, guid: 2b0dbe97f105ba343a22f3c04a9f15cb, type: 2}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.23529412, g: 0.007843138, b: 0.09411765, a: 1}
+        m_page_background_endColour: {r: 0.13333334, g: 0, b: 0.14509805, a: 1}
+        m_page_header_StartColour: {r: 0.49803925, g: 0, b: 0.08235294, a: 1}
+        m_page_header_EndColour: {r: 0.2627451, g: 0, b: 0.12941177, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.13333334, g: 0, b: 0.14509805, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.3921569, g: 0, b: 0.058823533, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.49803925, g: 0, b: 0.08235294, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.8627229, g: 0.86269706, b: 0.86271167, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.3254902, g: 0, b: 0.047058824, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0.019607844, b: 0, a: 1}
+  - m_name: Sticks Combo Event Theme
+    m_themeId: stickscombo
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 3de4f7cb2dee0eb4194941ec180c1411, type: 2}
+        m_banner_background_StartColour: {r: 0.006635166, g: 0.100556225, b: 0.0003783934, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.043137256, g: 0.5254902, b: 0.1254902, a: 1}
+        m_banner_startColour: {r: 0.16862746, g: 0.69411767, b: 0.20000002, a: 1}
+        m_banner_endColour: {r: 0.043137256, g: 0.5254902, b: 0.1254902, a: 1}
+        m_banner_insetColour: {r: 0.039215688, g: 0.35686275, b: 0.0627451, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.27450982, g: 0, b: 0.09019608, a: 1}
+        m_banner_textSecondaryColour: {r: 0, g: 0.2392157, b: 0, a: 1}
+        m_banner_textTertiaryColour: {r: 0.52096975, g: 0.5209542, b: 0.520963, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 3de4f7cb2dee0eb4194941ec180c1411, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.09411765, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0, g: 0.19215687, b: 0, a: 1}
+        m_banner_typeColour: {r: 0.16862746, g: 0.69411767, b: 0.20000002, a: 1}
+        m_banner_startColour: {r: 0.043137256, g: 0.5254902, b: 0.1254902, a: 1}
+        m_banner_endColour: {r: 0.16862746, g: 0.69411767, b: 0.2, a: 1}
+        m_banner_insetColour: {r: 0.07058824, g: 0.42352942, b: 0.101960786, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.055224404, g: 0.22622348, b: 0.0017313099, a: 1}
+        m_banner_textSecondaryColour: {r: 0, g: 0.23921569, b: 0, a: 1}
+        m_banner_textTertiaryColour: {r: 0.45490196, g: 0.8784314, b: 0.24313726, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 3de4f7cb2dee0eb4194941ec180c1411, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.09411766, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0, g: 0.19215688, b: 0, a: 1}
+        m_banner_typeColour: {r: 0.16862746, g: 0.69411767, b: 0.20000002, a: 1}
+        m_banner_startColour: {r: 0.043137256, g: 0.5254902, b: 0.1254902, a: 1}
+        m_banner_endColour: {r: 0.16862746, g: 0.69411767, b: 0.20000002, a: 1}
+        m_banner_insetColour: {r: 0.07058824, g: 0.42352945, b: 0.10196079, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0, g: 0.0627451, b: 0, a: 1}
+        m_banner_textSecondaryColour: {r: 0, g: 0.2392157, b: 0, a: 1}
+        m_banner_textTertiaryColour: {r: 0.454902, g: 0.87843144, b: 0.24313727, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.14901961, g: 0.21960786, b: 0.37647063, a: 1}
+        m_banner_startColour: {r: 0.1254902, g: 0.18823531, b: 0.29803923, a: 1}
+        m_banner_endColour: {r: 0.1254902, g: 0.16470589, b: 0.2901961, a: 1}
+        m_banner_insetColour: {r: 0.098039225, g: 0.13725491, b: 0.227451, a: 1}
+        m_banner_textColour: {r: 0.6, g: 0.80392164, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.4431373, g: 0.61960787, b: 0.8235295, a: 1}
+        m_banner_textTertiaryColour: {r: 0.6431373, g: 0.6431373, b: 0.6431373, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 3de4f7cb2dee0eb4194941ec180c1411, type: 2}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.16470589, g: 0.36078432, b: 0.6, a: 1}
+        m_banner_startColour: {r: 0.043137256, g: 0.5254902, b: 0.1254902, a: 1}
+        m_banner_endColour: {r: 0.16862746, g: 0.69411767, b: 0.20000002, a: 1}
+        m_banner_insetColour: {r: 0.07058824, g: 0.42352945, b: 0.10196079, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.040824354, g: 0.31071785, b: 0.0028831458, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.454902, g: 0.87843144, b: 0.24313727, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 1896250579268073, guid: 925471dec305f1140b529a21ce16ac09, type: 2}
+        m_page_backgroundImage: {fileID: 21300000, guid: 2b0dbe97f105ba343a22f3c04a9f15cb, type: 2}
+        m_page_specialImageScale: 0.9
+        m_page_background_startColour: {r: 0, g: 0.34901962, b: 0, a: 1}
+        m_page_background_endColour: {r: 0, g: 0.078431375, b: 0, a: 1}
+        m_page_header_StartColour: {r: 0.043137256, g: 0.5254902, b: 0.1254902, a: 1}
+        m_page_header_EndColour: {r: 0.043137256, g: 0.5254902, b: 0.1254902, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.13333334, g: 0, b: 0.14509805, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.043137256, g: 0.5254902, b: 0.1254902, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.16862746, g: 0.69411767, b: 0.20000002, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.8627229, g: 0.86269706, b: 0.86271167, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0.34901962, b: 0, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0.078431375, b: 0, a: 1}
+  - m_name: Tails Event Theme
+    m_themeId: tails
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 3de4f7cb2dee0eb4194941ec180c1411, type: 2}
+        m_banner_background_StartColour: {r: 0.006635166, g: 0.100556225, b: 0.0003783934, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.9647059, g: 0.6745098, b: 0.101960786, a: 1}
+        m_banner_startColour: {r: 0.9254902, g: 0.42352942, b: 0.015686275, a: 1}
+        m_banner_endColour: {r: 1, g: 0.7176471, b: 0, a: 1}
+        m_banner_insetColour: {r: 0.8588236, g: 0.40784317, b: 0.023529414, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.3703593, g: 0.116838686, b: 0.050448775, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.52096975, g: 0.5209542, b: 0.520963, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 3de4f7cb2dee0eb4194941ec180c1411, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.09411765, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0.3210975, g: 0.13939962, b: 0.017779995, a: 1}
+        m_banner_typeColour: {r: 0.96470594, g: 0.6745098, b: 0.10196079, a: 1}
+        m_banner_startColour: {r: 0.92549026, g: 0.42352945, b: 0.015686275, a: 1}
+        m_banner_endColour: {r: 1, g: 0.7176471, b: 0, a: 1}
+        m_banner_insetColour: {r: 0.8588236, g: 0.40784317, b: 0.023529414, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.49802887, g: 0.20623451, b: 0.08549653, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.92549026, g: 0.42352945, b: 0.015686275, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 3de4f7cb2dee0eb4194941ec180c1411, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.09411766, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0.32156864, g: 0.14117648, b: 0.019607844, a: 1}
+        m_banner_typeColour: {r: 0.92549026, g: 0.42352945, b: 0.015686275, a: 1}
+        m_banner_startColour: {r: 0.92549026, g: 0.42352945, b: 0.015686275, a: 1}
+        m_banner_endColour: {r: 1, g: 0.7176471, b: 0, a: 1}
+        m_banner_insetColour: {r: 0.768212, g: 0.24718562, b: 0.019342557, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0, g: 0.0627451, b: 0, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.96470594, g: 0.6745098, b: 0.10196079, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.14901961, g: 0.21960786, b: 0.37647063, a: 1}
+        m_banner_startColour: {r: 0.1254902, g: 0.18823531, b: 0.29803923, a: 1}
+        m_banner_endColour: {r: 0.1254902, g: 0.16470589, b: 0.2901961, a: 1}
+        m_banner_insetColour: {r: 0.098039225, g: 0.13725491, b: 0.227451, a: 1}
+        m_banner_textColour: {r: 0.6, g: 0.80392164, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.4431373, g: 0.61960787, b: 0.8235295, a: 1}
+        m_banner_textTertiaryColour: {r: 0.6431373, g: 0.6431373, b: 0.6431373, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 022c82f12a9049e47b63ddc6e2cef964, type: 2}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.16470589, g: 0.36078432, b: 0.6, a: 1}
+        m_banner_startColour: {r: 0.92549026, g: 0.42352945, b: 0.015686275, a: 1}
+        m_banner_endColour: {r: 1, g: 0.7176471, b: 0, a: 1}
+        m_banner_insetColour: {r: 1, g: 0.7176471, b: 0, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.49802887, g: 0.20623451, b: 0.08549653, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.49803925, g: 0.20784315, b: 0.08627451, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 21300000, guid: 2b0dbe97f105ba343a22f3c04a9f15cb, type: 2}
+        m_page_specialImageScale: 0.9
+        m_page_background_startColour: {r: 0.3210975, g: 0.13939962, b: 0.017779995, a: 1}
+        m_page_background_endColour: {r: 0.20478651, g: 0.08777699, b: 0.02213582, a: 1}
+        m_page_header_StartColour: {r: 0.73373324, g: 0.28698832, b: 0.04093092, a: 1}
+        m_page_header_EndColour: {r: 0.92549026, g: 0.42352945, b: 0.015686275, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.13333334, g: 0, b: 0.14509805, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.49803925, g: 0.20784315, b: 0.08627451, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.92549026, g: 0.42352945, b: 0.015686275, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.99843985, g: 0.9153201, b: 0.42301476, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 1, g: 0.7176471, b: 0, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.49803925, g: 0.20784315, b: 0.08627451, a: 1}
+  - m_name: Knuckles Event Theme
+    m_themeId: knuckles
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 6b7afc41ba5652844a0c160c366a1840, type: 2}
+        m_banner_background_StartColour: {r: 0.006635166, g: 0.100556225, b: 0.0003783934, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.7026653, g: 0, b: 0.048813373, a: 1}
+        m_banner_startColour: {r: 0.8392157, g: 0.21176471, b: 0.2, a: 1}
+        m_banner_endColour: {r: 0.6745098, g: 0.043137256, b: 0.039215688, a: 1}
+        m_banner_insetColour: {r: 0.5882353, g: 0.08627451, b: 0.05882353, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.5882353, g: 0.08627451, b: 0.05882353, a: 1}
+        m_banner_textSecondaryColour: {r: 0.36862746, g: 0.11764707, b: 0.050980397, a: 1}
+        m_banner_textTertiaryColour: {r: 0.52096975, g: 0.5209542, b: 0.520963, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 6b7afc41ba5652844a0c160c366a1840, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.09411765, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0.41876608, g: 0, b: 0.0058185337, a: 1}
+        m_banner_typeColour: {r: 0.8392157, g: 0.21176471, b: 0.2, a: 1}
+        m_banner_startColour: {r: 0.6745098, g: 0.043137256, b: 0.039215688, a: 1}
+        m_banner_endColour: {r: 0.8392157, g: 0.21176471, b: 0.2, a: 1}
+        m_banner_insetColour: {r: 0.5882353, g: 0.08627451, b: 0.05882353, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.5882353, g: 0.08627451, b: 0.05882353, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.9879589, g: 0.3146459, b: 0.32909253, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 6b7afc41ba5652844a0c160c366a1840, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.09411766, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0.41876608, g: 0, b: 0.0058185337, a: 1}
+        m_banner_typeColour: {r: 0.8392157, g: 0.21176471, b: 0.2, a: 1}
+        m_banner_startColour: {r: 0.6745098, g: 0.043137256, b: 0.039215688, a: 1}
+        m_banner_endColour: {r: 0.8392157, g: 0.21176471, b: 0.2, a: 1}
+        m_banner_insetColour: {r: 0.5882353, g: 0.08627451, b: 0.05882353, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0, g: 0.0627451, b: 0, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 1, g: 0.8482759, b: 0, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.14901961, g: 0.21960786, b: 0.37647063, a: 1}
+        m_banner_startColour: {r: 0.1254902, g: 0.18823531, b: 0.29803923, a: 1}
+        m_banner_endColour: {r: 0.1254902, g: 0.16470589, b: 0.2901961, a: 1}
+        m_banner_insetColour: {r: 0.098039225, g: 0.13725491, b: 0.227451, a: 1}
+        m_banner_textColour: {r: 0.6, g: 0.80392164, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.4431373, g: 0.61960787, b: 0.8235295, a: 1}
+        m_banner_textTertiaryColour: {r: 0.6431373, g: 0.6431373, b: 0.6431373, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: 6b7afc41ba5652844a0c160c366a1840, type: 2}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.16470589, g: 0.36078432, b: 0.6, a: 1}
+        m_banner_startColour: {r: 0.6745098, g: 0.043137256, b: 0.039215688, a: 1}
+        m_banner_endColour: {r: 0.8392157, g: 0.21176471, b: 0.2, a: 1}
+        m_banner_insetColour: {r: 0.5882353, g: 0.08627451, b: 0.05882353, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.3703593, g: 0.116838686, b: 0.050448775, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 21300000, guid: 2b0dbe97f105ba343a22f3c04a9f15cb, type: 2}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.5882353, g: 0.08627451, b: 0.05882353, a: 1}
+        m_page_background_endColour: {r: 0.257458, g: 0.032802295, b: 0.037435405, a: 1}
+        m_page_header_StartColour: {r: 0.6745098, g: 0.043137256, b: 0.039215688, a: 1}
+        m_page_header_EndColour: {r: 0.8392157, g: 0.21176471, b: 0.2, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.13333334, g: 0, b: 0.14509805, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.5882353, g: 0.08627451, b: 0.05882353, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.6745098, g: 0.043137256, b: 0.039215688, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.8627229, g: 0.86269706, b: 0.86271167, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.3703593, g: 0.116838686, b: 0.050448775, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.20164531, g: 0.06276637, b: 0.038902, a: 1}
+  - m_name: Amy Event Theme
+    m_themeId: amy
+    m_themeSettings:
+    - m_name: pending
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: f511dd55a524e5b40aa4072422aac3a9, type: 2}
+        m_banner_background_StartColour: {r: 0.006635166, g: 0.100556225, b: 0.0003783934, a: 1}
+        m_banner_background_EndColour: {r: 0.2509804, g: 0.2509804, b: 0.2509804, a: 1}
+        m_banner_typeColour: {r: 0.9607844, g: 0.40784317, b: 0.6156863, a: 1}
+        m_banner_startColour: {r: 0.9607844, g: 0.40784317, b: 0.6156863, a: 1}
+        m_banner_endColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_banner_insetColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.50980395, g: 0.08627451, b: 0.2, a: 1}
+        m_banner_textSecondaryColour: {r: 0.9607844, g: 0.40784317, b: 0.6156863, a: 1}
+        m_banner_textTertiaryColour: {r: 0.52096975, g: 0.5209542, b: 0.520963, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: active
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: f511dd55a524e5b40aa4072422aac3a9, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.09411765, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0.50980395, g: 0.08627451, b: 0.2, a: 1}
+        m_banner_typeColour: {r: 0.9607844, g: 0.40784317, b: 0.6156863, a: 1}
+        m_banner_startColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_banner_endColour: {r: 0.9607844, g: 0.40784317, b: 0.6156863, a: 1}
+        m_banner_insetColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.50980395, g: 0.08627451, b: 0.2, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 0.9607844, g: 0.40784317, b: 0.6156863, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finishing
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 21300000, guid: 3de4f7cb2dee0eb4194941ec180c1411, type: 2}
+        m_banner_background_StartColour: {r: 0, g: 0.09411766, b: 0, a: 1}
+        m_banner_background_EndColour: {r: 0.50980395, g: 0.08627451, b: 0.2, a: 1}
+        m_banner_typeColour: {r: 0.9898541, g: 0.48641863, b: 0.68292487, a: 1}
+        m_banner_startColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_banner_endColour: {r: 0.9607844, g: 0.40784317, b: 0.6156863, a: 1}
+        m_banner_insetColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.50980395, g: 0.08627451, b: 0.2, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: finished
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 1
+        m_banner_specialImageActive: 0
+        m_banner_specialImage: {fileID: 0}
+        m_banner_background_StartColour: {r: 0.03529412, g: 0.05882353, b: 0.1254902, a: 1}
+        m_banner_background_EndColour: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+        m_banner_typeColour: {r: 0.14901961, g: 0.21960786, b: 0.37647063, a: 1}
+        m_banner_startColour: {r: 0.1254902, g: 0.18823531, b: 0.29803923, a: 1}
+        m_banner_endColour: {r: 0.1254902, g: 0.16470589, b: 0.2901961, a: 1}
+        m_banner_insetColour: {r: 0.098039225, g: 0.13725491, b: 0.227451, a: 1}
+        m_banner_textColour: {r: 0.6, g: 0.80392164, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.07058824, g: 0.15294118, b: 0.3529412, a: 1}
+        m_banner_textSecondaryColour: {r: 0.4431373, g: 0.61960787, b: 0.8235295, a: 1}
+        m_banner_textTertiaryColour: {r: 0.6431373, g: 0.6431373, b: 0.6431373, a: 1}
+        m_page_prizeImageActive: 0
+        m_page_specialImageActive: 0
+        m_page_backgroundImageActive: 0
+        m_page_backgroundPrefabActive: 0
+        m_page_backgroundPrefab: {fileID: 0}
+        m_page_backgroundImage: {fileID: 0}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.04705883, g: 0.24705884, b: 0.48627454, a: 1}
+        m_page_background_endColour: {r: 0.027450982, g: 0.10196079, b: 0.27058825, a: 1}
+        m_page_header_StartColour: {r: 0.28627452, g: 0.58431375, b: 0.882353, a: 1}
+        m_page_header_EndColour: {r: 0.14901961, g: 0.40000004, b: 0.82745105, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarker_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0, g: 0, b: 1, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0, g: 0, b: 1, a: 1}
+    - m_name: info
+      m_visualSettings:
+        m_banner_prizeImageActive: 1
+        m_banner_typeImageActive: 0
+        m_banner_specialImageActive: 1
+        m_banner_specialImage: {fileID: 21300000, guid: f511dd55a524e5b40aa4072422aac3a9, type: 2}
+        m_banner_background_StartColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_background_EndColour: {r: 0.22517455, g: 0.0741633, b: 0.33088237, a: 1}
+        m_banner_typeColour: {r: 0.16470589, g: 0.36078432, b: 0.6, a: 1}
+        m_banner_startColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_banner_endColour: {r: 0.9607844, g: 0.40784317, b: 0.6156863, a: 1}
+        m_banner_insetColour: {r: 0.7941576, g: 0.1242602, b: 0.35633093, a: 1}
+        m_banner_textColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textEffectColour: {r: 0.50980395, g: 0.08627451, b: 0.2, a: 1}
+        m_banner_textSecondaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_banner_textTertiaryColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_prizeImageActive: 1
+        m_page_specialImageActive: 1
+        m_page_backgroundImageActive: 1
+        m_page_backgroundPrefabActive: 1
+        m_page_backgroundPrefab: {fileID: 1401114751180257, guid: 177be1f4a812374468f0acd48d13bbe7, type: 2}
+        m_page_backgroundImage: {fileID: 21300000, guid: 8bd47583f9957e04aaf3bf9baaea2964, type: 2}
+        m_page_specialImageScale: 1
+        m_page_background_startColour: {r: 0.6431373, g: 0.16862746, b: 0.40392157, a: 1}
+        m_page_background_endColour: {r: 0.50980395, g: 0.08627451, b: 0.2, a: 1}
+        m_page_header_StartColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_page_header_EndColour: {r: 0.8352942, g: 0.21960786, b: 0.427451, a: 1}
+        m_page_progressMarkerComplete_TextColour: {r: 0.13333334, g: 0, b: 0.14509805, a: 1}
+        m_page_progressMarker_StartColour: {r: 0.6839709, g: 0.11127103, b: 0.30954844, a: 1}
+        m_page_progressMarker_EndColour: {r: 0.9476118, g: 0.14206126, b: 0.42133874, a: 1}
+        m_page_progressMarkerComplete_StartColour: {r: 0.8627229, g: 0.86269706, b: 0.86271167, a: 1}
+        m_page_progressMarkerComplete_EndColour: {r: 1, g: 1, b: 1, a: 1}
+        m_page_progressMarkerOutline_StartColour: {r: 0.9898541, g: 0.48641863, b: 0.68292487, a: 1}
+        m_page_progressMarkerOutline_EndColour: {r: 0.50980395, g: 0.08627451, b: 0.2, a: 1}
+--- !u!114 &103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 14}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: e1ef54f1fb94db7448cb8556ead80cc3, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 15}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.5}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: da997a536b5ed4d40a21c778d7989344, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 15}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a37b2313a2e5e5210b4ab974d9cf208, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_requiredFeature: 17
+--- !u!114 &106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 16}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 300c1ed08b42df396608965426224366, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_start: {r: 0.078431375, g: 0.16862746, b: 0.2901961, a: 1}
+  m_end: {r: 0.03529412, g: 0.078431375, b: 0.16470589, a: 1}
+  m_direction: {x: 0, y: 1}
+  m_offset: 0
+  m_scale: 1
+--- !u!114 &107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 16}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 843be2c086f340ff67b05b3509c708fd, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_EffectColor: {r: 0, g: 0.15686275, b: 0.4627451, a: 0.5}
+  m_EffectDistance: {x: 4, y: -4}
+  m_UseGraphicAlpha: 1
+--- !u!114 &109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df1c39208f79fd990f0c1d487da66e94, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_EffectColor: {r: 0, g: 0.15686275, b: 0.4627451, a: 1}
+  m_EffectDistance: {x: 4, y: 4}
+  m_UseGraphicAlpha: 1
+  m_vertexMultiplier: 8
+--- !u!114 &110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 708705254, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 9d085b183969d1544ab924419300472f, type: 3}
+    m_FontSize: 64
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 10
+    m_MaxSize: 92
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 0.9
+  m_Text: VISIT STORE
+--- !u!114 &111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 19}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.6}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: 7c93aa2a67355ab4c9d197bc966bc6e1, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 20}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: 6ef0829ed27778b47ba63155b210cef0, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: 22724c05ecd824046b1f53c46864bc31, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 300c1ed08b42df396608965426224366, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_start: {r: 0.03137255, g: 0.07450981, b: 0.16470589, a: 1}
+  m_end: {r: 0.078431375, g: 0.17254902, b: 0.29411766, a: 1}
+  m_direction: {x: 0, y: 1}
+  m_offset: 0
+  m_scale: 1
+--- !u!114 &115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f27c5eded9c35b9593c4b5fa99fa0a6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_entryMode: 5
+  m_replacementUIShader: {fileID: 0}
+  m_replacementFontShader: {fileID: 0}
+--- !u!114 &116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 397bd5c1c6f909ba8f2fa219d8d1b0ba, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_pageToOpen: 48440092
+--- !u!114 &117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1301386320, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1980459831, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 200
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1280, y: 2272}
+  m_ScreenMatchMode: 1
+  m_MatchWidthOrHeight: 0.5
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+--- !u!114 &119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9acac7560c0891756725d7989d71f8ed, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_onShow:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 116}
+        m_MethodName: OpenPage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_onShowComplete:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 120}
+        m_MethodName: TriggerFTUEActionTelemetryEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_onHide:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 31}
+        m_MethodName: Play
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: build_out
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 30}
+        m_MethodName: Play
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: build_out
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_onHideComplete:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_objectsToActivate:
+  - {fileID: 11}
+  m_showDuration: -1
+  m_hideDuration: -1
+  m_immediatelyInteractable: 1
+  m_enableDisableBaseCanvas: 0
+  m_identifier: events
+  m_pageTransitionDelay: 0
+  m_namedReferences: []
+  m_onEditorLoad:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 1
+    m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_onEditorSave:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_fadeTransition: 1
+  m_generatedEventBannerList: []
+  m_eventBanner: {fileID: 1261059598248405, guid: ad2e7958af1522a4e92d60f8d2fc5712, type: 2}
+  m_eventsPanel: {fileID: 12}
+--- !u!114 &120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b5846e2a0a1719257c27d1099ebb246, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_StepID: 5.030.000
+  m_StepName: Event List Opened
+  m_EventPriority: 1
+  m_OnlyTriggerOnce: 1
+  m_requiresFTUEToBeActive: 0
+  m_PhasesToSendOn: 0
+--- !u!114 &121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01842682e70a24667a56822dd531c08f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_audioClip: {fileID: 8300000, guid: 424cda8abeceacf45bbde142325d32a5, type: 3}
+  m_playOnAwake: 0
+  m_playOnlyWhenActive: 0
+--- !u!114 &122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: e1ef54f1fb94db7448cb8556ead80cc3, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 300c1ed08b42df396608965426224366, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_start: {r: 0, g: 0, b: 0, a: 0.33}
+  m_end: {r: 1, g: 1, b: 1, a: 0.33}
+  m_direction: {x: 0, y: 1}
+  m_offset: 0
+  m_scale: 1
+--- !u!114 &124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: f6725a77fcccac546b43a808acc4e2f0, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+--- !u!114 &125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1200242548, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_ShowMaskGraphic: 1
+--- !u!114 &126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 300c1ed08b42df396608965426224366, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_start: {r: 0.039215688, g: 0.28627452, b: 0.7019608, a: 1}
+  m_end: {r: 0.13725491, g: 0.4627451, b: 0.7372549, a: 1}
+  m_direction: {x: 0, y: 1}
+  m_offset: 0
+  m_scale: 1
+--- !u!114 &127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Material: {fileID: 2100000, guid: 5d83757f61d1fce43a9bf708a28fbe68, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+  m_Sprite: {fileID: 21300000, guid: 1816eba5451641c488b9fe7ce547c3f2, type: 2}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0

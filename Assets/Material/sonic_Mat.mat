@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: sonic_Mat
+  m_Shader: {fileID: 4800000, guid: ce99a1be91168e24d984547b3a6acedb, type: 3}
+  m_ShaderKeywords:
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Diffuse:
+        m_Texture: {fileID: 2800000, guid: e95e8ef7ea5029f44b1a8cce36565b7f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+      _Cutoff: 0.5
+      _RimI: 0.64285725
+      _RimP: 1.0357143
+      _RimPower: 8
+      _SpecInt: 0.80357146
+      _SpecPower: 3.982143
+      _specI: 1.91
+      _specP: 5.96
+    m_Colors:
+      _Color: {r: 0.75735295, g: 0.7590262, b: 1, a: 1}

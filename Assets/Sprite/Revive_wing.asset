@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Revive_wing
+  m_Rect:
+    serializedVersion: 2
+    x: 683.0761
+    y: 388.02676
+    width: 233.89713
+    height: 254.89713
+  m_Offset: {x: -0.02468317, y: -0.5065592}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 182.8125
+  m_Pivot: {x: 0.49989447, y: 0.4980127}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 9d0161ecc14ae5d42b99d529549f4dfe, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 39
+      topology: 0
+      firstVertex: 0
+      vertexCount: 15
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0e000d000c000b000c000d000a000c000b0009000a000b0007000a000900080007000900010007000800060007000100020006000100040006000200030004000200050004000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 15
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 300
+      _typelessdata: ad6f943e5108053f000000000000000000000000673eb33d673e333f000000000000000000000000c73b893e010ee03d00000000000000000000000094a31f3f010ee0bd0000000000000000000000000ad7233fe7416bbe0000000000000000000000000ad7233fcd6e06be000000000000000000000000cd6e863d873d25bf0000000000000000000000009ad69cbdead731bf000000000000000000000000a73c17be673e333f000000000000000000000000c10f7cbef10a2f3f000000000000000000000000c10ffcbeead731bf000000000000000000000000d4a103bfe10eee3e000000000000000000000000c1080cbf8d7022bf0000000000000000000000000ad723bf010e603d0000000000000000000000000ad723bfa73c97be000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 683.0761
+      y: 388.02676
+      width: 233.89713
+      height: 254.89713
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 683, y: 387.03125}
+    settingsRaw: 67
+    uvTransform: {x: 182.8125, y: 800, z: 182.8125, w: 515}

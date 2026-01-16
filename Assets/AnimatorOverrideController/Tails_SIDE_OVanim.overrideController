@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Tails_SIDE_OVanim
+  m_Controller: {fileID: 9100000, guid: 2c1be2fb9a1d378449f16a49d731dfc7, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: a8650a93e7c4b384c9fc3efa885c9d1f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8b627861316df7746ba47d8f323be201, type: 2}

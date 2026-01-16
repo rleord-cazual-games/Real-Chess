@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: amy_ball
+  m_Shader: {fileID: 4800000, guid: 76b49efb1b349a047a5fe11a072ab8e3, type: 3}
+  m_ShaderKeywords:
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Diffuse:
+        m_Texture: {fileID: 2800000, guid: bbebe58655d891a4384e8bebc58169d4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+      _RimI: 0.07
+      _RimP: 1.11
+      _SpecInt: 1.81
+      _SpecPower: 1.01
+    m_Colors:
+      _Color: {r: 0.69411767, g: 0.3103114, b: 0.6117971, a: 1}

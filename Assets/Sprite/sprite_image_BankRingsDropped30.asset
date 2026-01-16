@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: sprite_image_BankRingsDropped30
+  m_Rect:
+    serializedVersion: 2
+    x: 250
+    y: 1290
+    width: 256
+    height: 256
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: b432d31fbaa2e964daa30dd107b03ff5, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 63
+      topology: 0
+      firstVertex: 0
+      vertexCount: 23
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1600150013001400130015001200130014001100130012000b0011001200100011000b000f0010000b000e000f000b000d000e000b000c000d000b000a000c000b0009000a000b0008000a000900070008000900050008000700030005000700010005000300040005000100060005000400030000000100020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 23
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 460
+      _typelessdata: 0ad7a33fcdcc4c3f00000000000000000000000052b89e3f8fc2f5bc0000000000000000000000000ad7a33fb81e853e000000000000000000000000f6289c3fae47813f0000000000000000000000005c8fa23f713d8abe0000000000000000000000000000a03fc3f528bf0000000000000000000000005c8fa23f295c0fbf0000000000000000000000003333933f295c8f3f0000000000000000000000003333933f52b85ebf000000000000000000000000cdcc8c3fec51983f000000000000000000000000cdcc8c3fd7a370bf000000000000000000000000ae47813f0ad7a33f0000000000000000000000009a99593f48e19abf000000000000000000000000713d4a3f0ad7a3bf000000000000000000000000ec5138bf0ad7a3bf0000000000000000000000009a9959bf3d0a97bf00000000000000000000000048e17abfcdcc8cbf000000000000000000000000cdcc8cbf5c8f82bf000000000000000000000000a4709dbf0ad7a33f000000000000000000000000ae47a1bf3d0a57bf0000000000000000000000005c8fa2bfa4709d3f0000000000000000000000000ad7a3bff6289c3f0000000000000000000000000ad7a3bf713d4abf000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 250
+      y: 1290
+      width: 256
+      height: 256
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 250, y: 1290}
+    settingsRaw: 67
+    uvTransform: {x: 100, y: 378, z: 100, w: 1418}

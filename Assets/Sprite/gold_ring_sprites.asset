@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: gold_ring_sprites
+  m_Rect:
+    serializedVersion: 2
+    x: 333.0761
+    y: 1091.0762
+    width: 375.84778
+    height: 375.91098
+  m_Offset: {x: -1.1201137E-05, y: -0.031614922}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.49999997, y: 0.4999159}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 9e8a5d6e2ae135349a4f10bf4a05ee66, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 93
+      topology: 0
+      firstVertex: 0
+      vertexCount: 31
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0f001e0011001c0011001e001d001c001e001b001c001d001a001c001b0019001a001b0018001a0019001700180019001600180017001500160017000300160015001400030015000400030014001300120010000d00100012000f0010000d00110010000f000e000f000d000c000e000d000b000c000d000a000c000b0009000a000b0008000a000900060008000900070008000600050007000600000005000600040005000000030004000000010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 31
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 620
+      _typelessdata: b81e653f0ad7e33e000000000000000000000000d7a3703f0ad7a3be000000000000000000000000d7a3703fc3f5a83e00000000000000000000000052b83e3f1f852bbf00000000000000000000000048e13a3fec51b8bd000000000000000000000000d7a3303f1f856b3e000000000000000000000000f6281c3f7b144e3f00000000000000000000000048e11a3f85ebd13e000000000000000000000000a470bd3eae47213f00000000000000000000000048e17a3ed7a3703f000000000000000000000000ec51b8bdf6283c3f000000000000000000000000713d8abed7a3703f000000000000000000000000a470bdbeae47213f000000000000000000000000a4701dbf295c4f3f000000000000000000000000b81e25bf3333b33e000000000000000000000000a4703dbf0ad723bd000000000000000000000000713d6abfc3f5a8be000000000000000000000000666646bfae4721bf000000000000000000000000d7a370bf8fc2b53e000000000000000000000000d7a370bf666666be0000000000000000000000001f852b3f9a9999be00000000000000000000000085eb113f6666e6be000000000000000000000000f628dc3e000060bf000000000000000000000000c3f5a83e14ae27bf0000000000000000000000003d0a573ed7a370bf000000000000000000000000295c8fbda4703dbf000000000000000000000000ae4761bed7a370bf00000000000000000000000048e1babe5c8f22bf000000000000000000000000b81ec5be1f856bbf000000000000000000000000cdcc0cbf8fc2f5be00000000000000000000000014ae27bfc3f5a8be000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 333.0761
+      y: 1091.0762
+      width: 375.84778
+      height: 375.91098
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 331, y: 1089}
+    settingsRaw: 67
+    uvTransform: {x: 200, y: 521, z: 200, w: 1279}

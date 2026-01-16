@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: PrizeBox_Sprite
+  m_Rect:
+    serializedVersion: 2
+    x: 0.059728622
+    y: 677.0761
+    width: 221.86415
+    height: 227.89713
+  m_Offset: {x: -2.9918082, y: 8.975326}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Pivot: {x: 0.48651513, y: 0.53938323}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 9d0161ecc14ae5d42b99d529549f4dfe, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 39
+      topology: 0
+      firstVertex: 0
+      vertexCount: 15
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0e000d000a000c000a000d000b000a000c0008000a000b0009000a000800060009000800070006000800030006000700040006000300010004000300050004000100030000000100020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 15
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 300
+      _typelessdata: 85eb913fb81e053e000000000000000000000000d7a3903f48e1fabe00000000000000000000000085eb913f8fc275bd0000000000000000000000001f858b3f3d0ad73e00000000000000000000000085eb913f14ae47bf00000000000000000000000085eb913fb81e05bf0000000000000000000000006666e63ea4709dbf0000000000000000000000000ad7a33d6666863f000000000000000000000000000000bf6666863f000000000000000000000000c3f528bfa4709dbf00000000000000000000000052b85ebf7b148ebf0000000000000000000000001f856bbfe17a543f00000000000000000000000048e17abf0ad7233d000000000000000000000000713d8abf3333b3be000000000000000000000000713d8abf333373bf000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0.059728622
+      y: 677.0761
+      width: 221.86415
+      height: 227.89713
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -20, y: 672}
+    settingsRaw: 67
+    uvTransform: {x: 100, y: 108, z: 100, w: 800}

@@ -1,0 +1,191 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!128 &12800000
+Font:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: HUD_42_digits_only
+  m_LineSpacing: 59.094
+  m_DefaultMaterial: {fileID: 2100000, guid: daf27e576e685bc40bd1719e46b64ead, type: 2}
+  m_FontSize: 42
+  m_Texture: {fileID: 2800000, guid: 28d91536661504e4e9a191d1662d93ab, type: 2}
+  m_AsciiStartOffset: 0
+  m_Tracking: 1
+  m_CharacterSpacing: 0
+  m_CharacterPadding: 1
+  m_ConvertCase: 3
+  m_CharacterRects:
+  - serializedVersion: 2
+    index: 48
+    uv:
+      serializedVersion: 2
+      x: 0
+      y: 0.2578125
+      width: 0.1953125
+      height: -0.2578125
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31
+      width: 25
+      height: -33
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 49
+    uv:
+      serializedVersion: 2
+      x: 0.1953125
+      y: 0.2578125
+      width: 0.1328125
+      height: -0.2578125
+    vert:
+      serializedVersion: 2
+      x: 2
+      y: 31
+      width: 17
+      height: -33
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 50
+    uv:
+      serializedVersion: 2
+      x: 0
+      y: 0.5078125
+      width: 0.203125
+      height: -0.25
+    vert:
+      serializedVersion: 2
+      x: -1
+      y: 31
+      width: 26
+      height: -32
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 51
+    uv:
+      serializedVersion: 2
+      x: 0.328125
+      y: 0.2578125
+      width: 0.1875
+      height: -0.2578125
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31
+      width: 24
+      height: -33
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 52
+    uv:
+      serializedVersion: 2
+      x: 0.203125
+      y: 0.5078125
+      width: 0.203125
+      height: -0.25
+    vert:
+      serializedVersion: 2
+      x: -1
+      y: 30
+      width: 26
+      height: -32
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 53
+    uv:
+      serializedVersion: 2
+      x: 0
+      y: 0.7578125
+      width: 0.1875
+      height: -0.25
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 30
+      width: 24
+      height: -32
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 54
+    uv:
+      serializedVersion: 2
+      x: 0.515625
+      y: 0.2578125
+      width: 0.1875
+      height: -0.2578125
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31
+      width: 24
+      height: -33
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 55
+    uv:
+      serializedVersion: 2
+      x: 0.40625
+      y: 0.5078125
+      width: 0.1875
+      height: -0.25
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 30
+      width: 24
+      height: -32
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 56
+    uv:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.765625
+      width: 0.1875
+      height: -0.2578125
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31
+      width: 24
+      height: -33
+    advance: 24
+    flipped: 0
+  - serializedVersion: 2
+    index: 57
+    uv:
+      serializedVersion: 2
+      x: 0.703125
+      y: 0.2578125
+      width: 0.1875
+      height: -0.2578125
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31
+      width: 24
+      height: -33
+    advance: 24
+    flipped: 0
+  m_KerningValues: {}
+  m_PixelScale: 0.1
+  m_FontData:
+  m_Ascent: 41.412
+  m_Descent: -15.414
+  m_DefaultStyle: 0
+  m_FontNames:
+  - KabelBoldITC
+  m_FallbackFonts:
+  - {fileID: 12800000, guid: 9d085b183969d1544ab924419300472f, type: 3}
+  m_FontRenderingMode: 0
+  m_UseLegacyBoundsCalculation: 0

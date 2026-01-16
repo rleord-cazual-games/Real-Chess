@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: PrizeBox_Red_Star_Ring_2
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 1618
+    width: 217.95709
+    height: 252.97325
+  m_Offset: {x: 19.021458, y: 1.5133718}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 50
+  m_Pivot: {x: 0.5872716, y: 0.50598234}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 6d37db5e4de063447b9b8cd19333e10c, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 78
+      topology: 0
+      firstVertex: 0
+      vertexCount: 26
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1900180016001700160018001400160017001500160014001100150014000300110014000100110003000200110001000000110002001300110000001200110013001000110012000e00110010000f000e0010000d000e000f0008000e000d000b000e0008000a0008000d000c000b0008000a0007000800090008000700060004000300000003000400050000000400030000000100020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 26
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 520
+      _typelessdata: 6666a6bff6281c400000000000000000000000007b14aebfec5118400000000000000000000000006666a6bf9a991940000000000000000000000000d7a3b0bf48e11a400000000000000000000000007b14aebf52b81e400000000000000000000000006666a6bfa4701d400000000000000000000000003333b3bff6281c400000000000000000000000006666e63fc3f5283f000000000000000000000000e17ad43fe17a94bf0000000000000000000000006666e63f9a99993e00000000000000000000000085ebd13f1f856b3f0000000000000000000000006666e63f5c8f02c00000000000000000000000006666e63f7b14eebf000000000000000000000000ec51b83f85ebd13f000000000000000000000000ae47a13f0ad723c00000000000000000000000003d0a973f000000400000000000000000000000000ad7233ecdcc0c400000000000000000000000008fc2f5bd0ad723c0000000000000000000000000cdccccbe00002040000000000000000000000000295c8fbf00002040000000000000000000000000b81ec5bf3d0a17400000000000000000000000008fc2f5bf14ae07c000000000000000000000000085eb11c0b81e85bf0000000000000000000000005c8f22c0295ccf3f0000000000000000000000000ad723c014aec73f0000000000000000000000000ad723c05c8fc2be000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 1618
+      width: 217.95709
+      height: 252.97325
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 1618}
+    settingsRaw: 67
+    uvTransform: {x: 50, y: 128, z: 50, w: 1746}

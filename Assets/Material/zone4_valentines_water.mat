@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: zone4_valentines_water
+  m_Shader: {fileID: 4800000, guid: 8951c3705526b564b984d495804a98d4, type: 3}
+  m_ShaderKeywords:
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 8a25ccf53dcb7544b8309d40c4a4c8e8, type: 3}
+        m_Scale: {x: 0.5, y: 0.5}
+        m_Offset: {x: 0, y: 0}
+      _Cube:
+        m_Texture: {fileID: 8900000, guid: d54d1db6de75c0f4e955e7c580c870df, type: 3}
+        m_Scale: {x: 1, y: 0.25}
+        m_Offset: {x: 0, y: 0}
+      _LightMap:
+        m_Texture: {fileID: 2800000, guid: 7fd891129e07b914b8af8df71c86666d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+      _Gloss: 43.1
+      _Specular: 0.165
+      _WaveScale: 0.02
+    m_Colors:
+      WaveControl: {r: -100, g: 0, b: -0.5, a: 0.43}
+      WaveSpeed: {r: 19, g: 9, b: -16, a: -7}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _horizonColor: {r: 0.31130883, g: 0.838, b: 0.78732175, a: 0.803}

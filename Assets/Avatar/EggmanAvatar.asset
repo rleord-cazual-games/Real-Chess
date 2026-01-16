@@ -1,0 +1,628 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!90 &9000000
+Avatar:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: EggmanAvatar
+  m_AvatarSize: 6968
+  m_Avatar:
+    serializedVersion: 3
+    m_AvatarSkeleton:
+      data:
+        m_Node:
+        - m_ParentId: -1
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 4
+          m_AxesId: -1
+        - m_ParentId: 4
+          m_AxesId: -1
+        - m_ParentId: 6
+          m_AxesId: -1
+        - m_ParentId: 7
+          m_AxesId: -1
+        - m_ParentId: 8
+          m_AxesId: -1
+        - m_ParentId: 9
+          m_AxesId: -1
+        - m_ParentId: 10
+          m_AxesId: -1
+        - m_ParentId: 11
+          m_AxesId: -1
+        - m_ParentId: 8
+          m_AxesId: -1
+        - m_ParentId: 13
+          m_AxesId: -1
+        - m_ParentId: 14
+          m_AxesId: -1
+        - m_ParentId: 15
+          m_AxesId: -1
+        - m_ParentId: 8
+          m_AxesId: -1
+        - m_ParentId: 17
+          m_AxesId: -1
+        - m_ParentId: 18
+          m_AxesId: -1
+        - m_ParentId: 18
+          m_AxesId: -1
+        - m_ParentId: 20
+          m_AxesId: -1
+        - m_ParentId: 21
+          m_AxesId: -1
+        - m_ParentId: 22
+          m_AxesId: -1
+        - m_ParentId: 23
+          m_AxesId: -1
+        - m_ParentId: 24
+          m_AxesId: -1
+        - m_ParentId: 25
+          m_AxesId: -1
+        - m_ParentId: 23
+          m_AxesId: -1
+        - m_ParentId: 27
+          m_AxesId: -1
+        - m_ParentId: 28
+          m_AxesId: -1
+        - m_ParentId: 23
+          m_AxesId: -1
+        - m_ParentId: 30
+          m_AxesId: -1
+        - m_ParentId: 31
+          m_AxesId: -1
+        - m_ParentId: 23
+          m_AxesId: -1
+        - m_ParentId: 33
+          m_AxesId: -1
+        - m_ParentId: 34
+          m_AxesId: -1
+        - m_ParentId: 23
+          m_AxesId: -1
+        - m_ParentId: 36
+          m_AxesId: -1
+        - m_ParentId: 37
+          m_AxesId: -1
+        - m_ParentId: 18
+          m_AxesId: -1
+        - m_ParentId: 39
+          m_AxesId: -1
+        - m_ParentId: 40
+          m_AxesId: -1
+        - m_ParentId: 41
+          m_AxesId: -1
+        - m_ParentId: 42
+          m_AxesId: -1
+        - m_ParentId: 43
+          m_AxesId: -1
+        - m_ParentId: 44
+          m_AxesId: -1
+        - m_ParentId: 42
+          m_AxesId: -1
+        - m_ParentId: 46
+          m_AxesId: -1
+        - m_ParentId: 47
+          m_AxesId: -1
+        - m_ParentId: 42
+          m_AxesId: -1
+        - m_ParentId: 49
+          m_AxesId: -1
+        - m_ParentId: 50
+          m_AxesId: -1
+        - m_ParentId: 42
+          m_AxesId: -1
+        - m_ParentId: 52
+          m_AxesId: -1
+        - m_ParentId: 53
+          m_AxesId: -1
+        - m_ParentId: 42
+          m_AxesId: -1
+        - m_ParentId: 55
+          m_AxesId: -1
+        - m_ParentId: 56
+          m_AxesId: -1
+        m_ID: 000000008b25473ba96ec35540069b725efe3d(be41e8141778097-fd817da00d93399.75afb877ee25b070ec042de7d1f9bdd+5c91c66495526f0*f545e54/4db378d-8c50f0f-be40e87+5bf750c1121611964db1ff45116f33250d9e0d60c567e33/5ff4080)4e6869901f5eb576b735dff)16ddfae)b63db501c6aec065f75c22267d98a59(500397d-71ce3c7+94fba5e/21988841904fe4b457ad07e5df699df7b2e45234e0b804e,1af068b3c9cb1bb)c8e4e67080c93ef*210acc4)9051750)29aa3e8-5091d3d571d0adc6e20f2e14c63c846-f742b39+0b6c2e63b7a79bf116c36b54c
+        m_AxesArray: []
+    m_AvatarSkeletonPose:
+      data:
+        m_X:
+        - t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: -0.26191673}
+          q: {x: -5.3385083E-08, y: 0.7071068, z: 0.7071068, w: 5.3385083E-08}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.00623497, y: 1.5632439, z: 0.06719146}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: 0, y: -0, z: -0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: 0, y: -0, z: -0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0.047682066, z: 0.81893116}
+          q: {x: 0, y: 0, z: 0.7071063, w: 0.70710725}
+          s: {x: 0.99999994, y: 0.99999994, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.5416745, y: 0.45451924, z: 0.45451972, w: 0.541676}
+          s: {x: 1, y: 0.99999994, z: 0.99999994}
+        - t: {x: -0.1097612, y: -0.037010916, z: 2.746863E-07}
+          q: {x: -1.9613622E-06, y: 9.272293E-07, z: 0.020116426, w: 0.99979764}
+          s: {x: 1.0000001, y: 1.0000001, z: 1}
+        - t: {x: 0.11116104, y: 0.03256565, z: 0.09712019}
+          q: {x: -0.07454599, y: 0.99705404, z: -0.009593517, w: -0.015299506}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.4692011, y: 0, z: 4.7683715E-09}
+          q: {x: 8.9435437E-10, y: 2.89165E-09, z: 0.09469248, w: 0.9955066}
+          s: {x: 0.9999999, y: 1, z: 1}
+        - t: {x: -0.27284983, y: 1.9073486E-08, z: 4.7683715E-09}
+          q: {x: -0.05345119, y: -0.011208931, z: -0.087802984, w: 0.99463964}
+          s: {x: 1.0000001, y: 1, z: 1.0000001}
+        - t: {x: -0.08360915, y: 0.14680843, z: 0}
+          q: {x: 1.5454313E-08, y: -1.5454313E-08, z: -0.7071068, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: 0.111161195, y: 0.032566156, z: -0.097120054}
+          q: {x: -0.07454603, y: 0.99705404, z: 0.009596334, w: 0.015299696}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.46920112, y: -2.3841857E-09, z: 0}
+          q: {x: -2.5168454E-09, y: -3.0459808E-09, z: 0.09469248, w: 0.9955066}
+          s: {x: 1, y: 1, z: 1.0000001}
+        - t: {x: -0.2728498, y: -9.536743E-09, z: 0}
+          q: {x: 0.053451188, y: 0.0112088425, z: -0.08780299, w: 0.99463964}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.08360915, y: 0.14680843, z: 0}
+          q: {x: -1.5454312E-08, y: 1.5454312E-08, z: -0.7071068, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.19179389, y: -0.00020778655, z: -5.763286E-10}
+          q: {x: 1.1133842E-13, y: -1.7974332E-07, z: 0.06480505, w: 0.997898}
+          s: {x: 1.0000001, y: 1.0000001, z: 1}
+        - t: {x: -0.23290451, y: 0.013085555, z: 0.00015874999}
+          q: {x: 2.3391011E-14, y: 4.440892E-16, z: -2.3283064E-10, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.03453537, y: -0.002214942, z: 0}
+          q: {x: -1.3468712E-13, y: -6.374148E-09, z: 0.0022988429, w: 0.9999974}
+          s: {x: 0.99999994, y: 0.99999994, z: 1}
+        - t: {x: 0.02321228, y: -0.045492582, z: 0.1466217}
+          q: {x: -0.6591087, y: -0.0002634544, z: 0.7520476, w: -0.00029849488}
+          s: {x: 1.0000001, y: 1, z: 1.0000001}
+        - t: {x: -0.16297153, y: 0, z: 0}
+          q: {x: -0.0017302135, y: 0.07654547, z: -0.02032052, w: 0.9968575}
+          s: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+        - t: {x: -0.29198885, y: 0, z: -1.5258789E-07}
+          q: {x: -6.4315247E-13, y: 9.313222E-10, z: 0.0006905799, w: 0.99999976}
+          s: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.2662239, y: 4.7683715E-09, z: 0}
+          q: {x: -0.7036999, y: 0.028456017, z: -0.028684398, w: 0.70934755}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.10935867, y: -0.002688751, z: 0.0623802}
+          q: {x: -0.06313493, y: 0.07030305, z: -0.041909963, w: 0.9946432}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.03990486, y: -1.5258789E-07, z: 1.9073486E-08}
+          q: {x: -0.0069537857, y: 1.3069696E-05, z: -0.0018791246, w: 0.9999741}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.036232833, y: 0, z: -1.9073486E-08}
+          q: {x: -0.027940502, y: 0.00041312055, z: -0.014778901, w: 0.9995003}
+          s: {x: 1, y: 1, z: 0.9999999}
+        - t: {x: -0.13478798, y: -0.010955505, z: 0.025206728}
+          q: {x: -0.0032816038, y: 0.04453549, z: -0.057543058, w: 0.9973438}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.036546096, y: 0, z: -4.7683715E-09}
+          q: {x: 7.314081E-05, y: -0.004495683, z: 0.016266594, w: 0.9998576}
+          s: {x: 1, y: 1, z: 1.0000001}
+        - t: {x: -0.045026932, y: 0, z: -1.4305114E-08}
+          q: {x: -2.758841E-10, y: -1.650121E-08, z: -0.030820997, w: 0.99952495}
+          s: {x: 1, y: 1, z: 0.99999994}
+        - t: {x: -0.13824996, y: -0.0148294065, z: -0.01326613}
+          q: {x: -0.044725947, y: -0.00544361, z: 0.00024371795, w: 0.99898446}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.051911924, y: 1.5258789E-07, z: -9.536743E-09}
+          q: {x: 3.835887E-09, y: 2.640078E-09, z: -0.040688436, w: 0.99917185}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.04381584, y: 0, z: 9.536743E-09}
+          q: {x: -3.638906E-09, y: 4.2661736E-09, z: -0.020426752, w: 0.9997914}
+          s: {x: 0.99999994, y: 0.99999994, z: 1}
+        - t: {x: -0.12979752, y: -0.0064497376, z: -0.053479016}
+          q: {x: -0.01604534, y: -0.057070304, z: 0.0009173271, w: 0.9982408}
+          s: {x: 0.99999994, y: 1, z: 1.0000002}
+        - t: {x: -0.053424835, y: 0, z: 2.3841857E-09}
+          q: {x: -0.019457912, y: -0.018689947, z: -0.0471217, w: 0.9985247}
+          s: {x: 0.99999994, y: 1, z: 1}
+        - t: {x: -0.040947035, y: 0, z: 0}
+          q: {x: -0.020222232, y: -0.017860167, z: -0.005337221, w: 0.99962175}
+          s: {x: 1.0000001, y: 1, z: 1}
+        - t: {x: -0.046181638, y: 0.010499725, z: -0.054018352}
+          q: {x: 0.587886, y: -0.5584918, z: 0.35314795, w: 0.46665132}
+          s: {x: 1.0000002, y: 1.0000002, z: 1.0000001}
+        - t: {x: -0.04271343, y: 0, z: 0}
+          q: {x: 8.365345E-09, y: -5.2659416E-10, z: -0.06282514, w: 0.9980246}
+          s: {x: 1.0000001, y: 1.0000001, z: 1}
+        - t: {x: -0.031256676, y: -7.6293944E-08, z: 0}
+          q: {x: -3.958114E-09, y: 7.939048E-12, z: -0.0020057617, w: 0.99999803}
+          s: {x: 1, y: 0.99999994, z: 1}
+        - t: {x: 0.02321228, y: -0.04549177, z: -0.14693937}
+          q: {x: 0.6557881, y: 0.00026009112, z: 0.7549449, w: -0.00030152762}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.16297153, y: 0, z: 0}
+          q: {x: 0.0018197474, y: -0.08093776, z: -0.020312695, w: 0.9965105}
+          s: {x: 0.99999994, y: 0.9999999, z: 1}
+        - t: {x: -0.29198885, y: 0, z: 0}
+          q: {x: -6.4315247E-13, y: 9.313222E-10, z: 0.0006905799, w: 0.99999976}
+          s: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.26622388, y: 9.536743E-09, z: 0}
+          q: {x: 0.7036999, y: -0.028456017, z: -0.028684398, w: 0.70934755}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.109358594, y: -0.002688751, z: -0.0623802}
+          q: {x: 0.06313493, y: -0.07030309, z: -0.041909963, w: 0.9946432}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.03990501, y: 1.5258789E-07, z: 3.8146972E-08}
+          q: {x: 0.006953789, y: -1.3062719E-05, z: -0.0018791246, w: 0.9999741}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.036232833, y: -1.5258789E-07, z: 0}
+          q: {x: 0.027940514, y: -0.0004131441, z: -0.014778904, w: 0.9995003}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.1347879, y: -0.010955505, z: -0.02520673}
+          q: {x: 0.0032816043, y: -0.04453549, z: -0.057543058, w: 0.9973438}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.036546018, y: 1.5258789E-07, z: -9.536743E-09}
+          q: {x: -7.313964E-05, y: 0.004495683, z: 0.016266594, w: 0.9998576}
+          s: {x: 1, y: 1, z: 1.0000001}
+        - t: {x: -0.045027006, y: -1.5258789E-07, z: -1.4305114E-08}
+          q: {x: -1.9454334E-10, y: 8.799534E-09, z: -0.030820997, w: 0.99952495}
+          s: {x: 0.99999994, y: 1, z: 0.99999994}
+        - t: {x: -0.13824989, y: -0.014829559, z: 0.013266122}
+          q: {x: 0.044725947, y: 0.0054436065, z: 0.0002437191, w: 0.99898446}
+          s: {x: 0.99999994, y: 1, z: 0.99999994}
+        - t: {x: -0.051911924, y: -1.5258789E-07, z: 0}
+          q: {x: -3.5232612E-09, y: 5.0369704E-09, z: -0.040688436, w: 0.99917185}
+          s: {x: 1.0000001, y: 1, z: 1}
+        - t: {x: -0.04381584, y: -1.5258789E-07, z: 0}
+          q: {x: 7.3729316E-09, y: -3.8767047E-09, z: -0.020426754, w: 0.9997914}
+          s: {x: 1, y: 0.99999994, z: 1}
+        - t: {x: -0.12979735, y: -0.0064497376, z: 0.053479012}
+          q: {x: 0.016045341, y: 0.0570703, z: 0.00091732625, w: 0.9982408}
+          s: {x: 0.9999999, y: 1, z: 1.0000001}
+        - t: {x: -0.05342491, y: 0, z: 4.7683715E-09}
+          q: {x: 0.01945791, y: 0.018689947, z: -0.047121704, w: 0.9985247}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.04094696, y: 0, z: 0}
+          q: {x: 0.020222232, y: 0.017860167, z: -0.005337217, w: 0.99962175}
+          s: {x: 1.0000001, y: 1, z: 1}
+        - t: {x: -0.046181563, y: 0.01049942, z: 0.054018334}
+          q: {x: 0.587886, y: -0.5584918, z: -0.35314795, w: -0.46665132}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.04271341, y: 1.5258789E-07, z: 1.5258789E-07}
+          q: {x: -1.8656503E-09, y: -1.4813215E-08, z: -0.06282514, w: 0.9980246}
+          s: {x: 1.0000001, y: 1, z: 1}
+        - t: {x: -0.031256713, y: -7.6293944E-08, z: 0}
+          q: {x: 0, y: -0, z: -0.0020057792, w: 0.99999803}
+          s: {x: 1, y: 1, z: 1}
+    m_DefaultPose:
+      data:
+        m_X:
+        - t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: -0.26191673}
+          q: {x: -5.3385083E-08, y: 0.7071068, z: 0.7071068, w: 5.3385083E-08}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.00623497, y: 1.5632439, z: 0.06719146}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: 0, y: -0, z: -0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: 0, y: -0, z: -0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0.047682066, z: 0.81893116}
+          q: {x: 0, y: 0, z: 0.7071063, w: 0.70710725}
+          s: {x: 0.99999994, y: 0.99999994, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.5416745, y: 0.45451924, z: 0.45451972, w: 0.541676}
+          s: {x: 1, y: 0.99999994, z: 0.99999994}
+        - t: {x: -0.1097612, y: -0.037010916, z: 2.746863E-07}
+          q: {x: -1.9613622E-06, y: 9.272293E-07, z: 0.020116426, w: 0.99979764}
+          s: {x: 1.0000001, y: 1.0000001, z: 1}
+        - t: {x: 0.11116104, y: 0.03256565, z: 0.09712019}
+          q: {x: -0.07454599, y: 0.99705404, z: -0.009593517, w: -0.015299506}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.4692011, y: 0, z: 4.7683715E-09}
+          q: {x: 8.9435437E-10, y: 2.89165E-09, z: 0.09469248, w: 0.9955066}
+          s: {x: 0.9999999, y: 1, z: 1}
+        - t: {x: -0.27284983, y: 1.9073486E-08, z: 4.7683715E-09}
+          q: {x: -0.05345119, y: -0.011208931, z: -0.087802984, w: 0.99463964}
+          s: {x: 1.0000001, y: 1, z: 1.0000001}
+        - t: {x: -0.08360915, y: 0.14680843, z: 0}
+          q: {x: 1.5454313E-08, y: -1.5454313E-08, z: -0.7071068, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: 0.111161195, y: 0.032566156, z: -0.097120054}
+          q: {x: -0.07454603, y: 0.99705404, z: 0.009596334, w: 0.015299696}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.46920112, y: -2.3841857E-09, z: 0}
+          q: {x: -2.5168454E-09, y: -3.0459808E-09, z: 0.09469248, w: 0.9955066}
+          s: {x: 1, y: 1, z: 1.0000001}
+        - t: {x: -0.2728498, y: -9.536743E-09, z: 0}
+          q: {x: 0.053451188, y: 0.0112088425, z: -0.08780299, w: 0.99463964}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.08360915, y: 0.14680843, z: 0}
+          q: {x: -1.5454312E-08, y: 1.5454312E-08, z: -0.7071068, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.19179389, y: -0.00020778655, z: -5.763286E-10}
+          q: {x: 1.1133842E-13, y: -1.7974332E-07, z: 0.06480505, w: 0.997898}
+          s: {x: 1.0000001, y: 1.0000001, z: 1}
+        - t: {x: -0.23290451, y: 0.013085555, z: 0.00015874999}
+          q: {x: 2.3391011E-14, y: 4.440892E-16, z: -2.3283064E-10, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.03453537, y: -0.002214942, z: 0}
+          q: {x: -1.3468712E-13, y: -6.374148E-09, z: 0.0022988429, w: 0.9999974}
+          s: {x: 0.99999994, y: 0.99999994, z: 1}
+        - t: {x: 0.02321228, y: -0.045492582, z: 0.1466217}
+          q: {x: -0.6591087, y: -0.0002634544, z: 0.7520476, w: -0.00029849488}
+          s: {x: 1.0000001, y: 1, z: 1.0000001}
+        - t: {x: -0.16297153, y: 0, z: 0}
+          q: {x: -0.0017302135, y: 0.07654547, z: -0.02032052, w: 0.9968575}
+          s: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+        - t: {x: -0.29198885, y: 0, z: -1.5258789E-07}
+          q: {x: -6.4315247E-13, y: 9.313222E-10, z: 0.0006905799, w: 0.99999976}
+          s: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.2662239, y: 4.7683715E-09, z: 0}
+          q: {x: -0.7036999, y: 0.028456017, z: -0.028684398, w: 0.70934755}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.10935867, y: -0.002688751, z: 0.0623802}
+          q: {x: -0.06313493, y: 0.07030305, z: -0.041909963, w: 0.9946432}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.03990486, y: -1.5258789E-07, z: 1.9073486E-08}
+          q: {x: -0.0069537857, y: 1.3069696E-05, z: -0.0018791246, w: 0.9999741}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.036232833, y: 0, z: -1.9073486E-08}
+          q: {x: -0.027940502, y: 0.00041312055, z: -0.014778901, w: 0.9995003}
+          s: {x: 1, y: 1, z: 0.9999999}
+        - t: {x: -0.13478798, y: -0.010955505, z: 0.025206728}
+          q: {x: -0.0032816038, y: 0.04453549, z: -0.057543058, w: 0.9973438}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.036546096, y: 0, z: -4.7683715E-09}
+          q: {x: 7.314081E-05, y: -0.004495683, z: 0.016266594, w: 0.9998576}
+          s: {x: 1, y: 1, z: 1.0000001}
+        - t: {x: -0.045026932, y: 0, z: -1.4305114E-08}
+          q: {x: -2.758841E-10, y: -1.650121E-08, z: -0.030820997, w: 0.99952495}
+          s: {x: 1, y: 1, z: 0.99999994}
+        - t: {x: -0.13824996, y: -0.0148294065, z: -0.01326613}
+          q: {x: -0.044725947, y: -0.00544361, z: 0.00024371795, w: 0.99898446}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.051911924, y: 1.5258789E-07, z: -9.536743E-09}
+          q: {x: 3.835887E-09, y: 2.640078E-09, z: -0.040688436, w: 0.99917185}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.04381584, y: 0, z: 9.536743E-09}
+          q: {x: -3.638906E-09, y: 4.2661736E-09, z: -0.020426752, w: 0.9997914}
+          s: {x: 0.99999994, y: 0.99999994, z: 1}
+        - t: {x: -0.12979752, y: -0.0064497376, z: -0.053479016}
+          q: {x: -0.01604534, y: -0.057070304, z: 0.0009173271, w: 0.9982408}
+          s: {x: 0.99999994, y: 1, z: 1.0000002}
+        - t: {x: -0.053424835, y: 0, z: 2.3841857E-09}
+          q: {x: -0.019457912, y: -0.018689947, z: -0.0471217, w: 0.9985247}
+          s: {x: 0.99999994, y: 1, z: 1}
+        - t: {x: -0.040947035, y: 0, z: 0}
+          q: {x: -0.020222232, y: -0.017860167, z: -0.005337221, w: 0.99962175}
+          s: {x: 1.0000001, y: 1, z: 1}
+        - t: {x: -0.046181638, y: 0.010499725, z: -0.054018352}
+          q: {x: 0.587886, y: -0.5584918, z: 0.35314795, w: 0.46665132}
+          s: {x: 1.0000002, y: 1.0000002, z: 1.0000001}
+        - t: {x: -0.04271343, y: 0, z: 0}
+          q: {x: 8.365345E-09, y: -5.2659416E-10, z: -0.06282514, w: 0.9980246}
+          s: {x: 1.0000001, y: 1.0000001, z: 1}
+        - t: {x: -0.031256676, y: -7.6293944E-08, z: 0}
+          q: {x: -3.958114E-09, y: 7.939048E-12, z: -0.0020057617, w: 0.99999803}
+          s: {x: 1, y: 0.99999994, z: 1}
+        - t: {x: 0.02321228, y: -0.04549177, z: -0.14693937}
+          q: {x: 0.6557881, y: 0.00026009112, z: 0.7549449, w: -0.00030152762}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.16297153, y: 0, z: 0}
+          q: {x: 0.0018197474, y: -0.08093776, z: -0.020312695, w: 0.9965105}
+          s: {x: 0.99999994, y: 0.9999999, z: 1}
+        - t: {x: -0.29198885, y: 0, z: 0}
+          q: {x: -6.4315247E-13, y: 9.313222E-10, z: 0.0006905799, w: 0.99999976}
+          s: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.26622388, y: 9.536743E-09, z: 0}
+          q: {x: 0.7036999, y: -0.028456017, z: -0.028684398, w: 0.70934755}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.109358594, y: -0.002688751, z: -0.0623802}
+          q: {x: 0.06313493, y: -0.07030309, z: -0.041909963, w: 0.9946432}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.03990501, y: 1.5258789E-07, z: 3.8146972E-08}
+          q: {x: 0.006953789, y: -1.3062719E-05, z: -0.0018791246, w: 0.9999741}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.036232833, y: -1.5258789E-07, z: 0}
+          q: {x: 0.027940514, y: -0.0004131441, z: -0.014778904, w: 0.9995003}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0.1347879, y: -0.010955505, z: -0.02520673}
+          q: {x: 0.0032816043, y: -0.04453549, z: -0.057543058, w: 0.9973438}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.036546018, y: 1.5258789E-07, z: -9.536743E-09}
+          q: {x: -7.313964E-05, y: 0.004495683, z: 0.016266594, w: 0.9998576}
+          s: {x: 1, y: 1, z: 1.0000001}
+        - t: {x: -0.045027006, y: -1.5258789E-07, z: -1.4305114E-08}
+          q: {x: -1.9454334E-10, y: 8.799534E-09, z: -0.030820997, w: 0.99952495}
+          s: {x: 0.99999994, y: 1, z: 0.99999994}
+        - t: {x: -0.13824989, y: -0.014829559, z: 0.013266122}
+          q: {x: 0.044725947, y: 0.0054436065, z: 0.0002437191, w: 0.99898446}
+          s: {x: 0.99999994, y: 1, z: 0.99999994}
+        - t: {x: -0.051911924, y: -1.5258789E-07, z: 0}
+          q: {x: -3.5232612E-09, y: 5.0369704E-09, z: -0.040688436, w: 0.99917185}
+          s: {x: 1.0000001, y: 1, z: 1}
+        - t: {x: -0.04381584, y: -1.5258789E-07, z: 0}
+          q: {x: 7.3729316E-09, y: -3.8767047E-09, z: -0.020426754, w: 0.9997914}
+          s: {x: 1, y: 0.99999994, z: 1}
+        - t: {x: -0.12979735, y: -0.0064497376, z: 0.053479012}
+          q: {x: 0.016045341, y: 0.0570703, z: 0.00091732625, w: 0.9982408}
+          s: {x: 0.9999999, y: 1, z: 1.0000001}
+        - t: {x: -0.05342491, y: 0, z: 4.7683715E-09}
+          q: {x: 0.01945791, y: 0.018689947, z: -0.047121704, w: 0.9985247}
+          s: {x: 1, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.04094696, y: 0, z: 0}
+          q: {x: 0.020222232, y: 0.017860167, z: -0.005337217, w: 0.99962175}
+          s: {x: 1.0000001, y: 1, z: 1}
+        - t: {x: -0.046181563, y: 0.01049942, z: 0.054018334}
+          q: {x: 0.587886, y: -0.5584918, z: -0.35314795, w: -0.46665132}
+          s: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        - t: {x: -0.04271341, y: 1.5258789E-07, z: 1.5258789E-07}
+          q: {x: -1.8656503E-09, y: -1.4813215E-08, z: -0.06282514, w: 0.9980246}
+          s: {x: 1.0000001, y: 1, z: 1}
+        - t: {x: -0.031256713, y: -7.6293944E-08, z: 0}
+          q: {x: 0, y: -0, z: -0.0020057792, w: 0.99999803}
+          s: {x: 1, y: 1, z: 1}
+    m_SkeletonNameIDArray: 000000008b25473ba96ec35540069b724b2cdb.d366c64)7511057/5cfafcd.eb358a561b27d8c6a25a058/b965f8c1e81adc26f219a6d5dcec384,27d3c50276ace1e56d9a8d5-141e2d6/38ec23474a8b85b722fbf70.1915738,88a2461/00847c604c2a103(d78f00a14abd2a2)a053742,2bf664b5b3de2a5.d440659-bfe57504287b3ac74875574/03d047d691183ab03c6646f.97c356670f3093c4b740e17-872ce3a*c6147bd,9ebdec460991064+423416d2d484ba0/e5e8625/be4d72c62de7ba7(91fb73e.2a5e6377b642aae10dce413,966b51a50f21aa9679dd508-027840149
+    m_Human:
+      data:
+        serializedVersion: 2
+        m_RootX:
+          t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        m_Skeleton:
+          data:
+            m_Node: []
+            m_ID:
+            m_AxesArray: []
+        m_SkeletonPose:
+          data:
+            m_X: []
+        m_LeftHand:
+          data:
+            m_HandBoneIndex: ffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/f
+        m_RightHand:
+          data:
+            m_HandBoneIndex: ffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/f
+        m_Handles: []
+        m_ColliderArray: []
+        m_HumanBoneIndex: ffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/f
+        m_HumanBoneMass:
+        - 0.14545456
+        - 0.12121213
+        - 0.12121213
+        - 0.048484854
+        - 0.048484854
+        - 0.009696971
+        - 0.009696971
+        - 0.030303033
+        - 0.14545456
+        - 0.14545456
+        - 0.012121214
+        - 0.048484854
+        - 0.006060607
+        - 0.006060607
+        - 0.024242427
+        - 0.024242427
+        - 0.01818182
+        - 0.01818182
+        - 0.006060607
+        - 0.006060607
+        - 0.0024242427
+        - 0.0024242427
+        - 0
+        - 0
+        - 0
+        m_ColliderIndex: ffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/fffffff/f
+        m_Scale: 1
+        m_ArmTwist: 0.5
+        m_ForeArmTwist: 0.5
+        m_UpperLegTwist: 0.5
+        m_LegTwist: 0.5
+        m_ArmStretch: 0.05
+        m_LegStretch: 0.05
+        m_FeetSpacing: 0
+        m_HasLeftHand: 0
+        m_HasRightHand: 0
+        m_HasTDoF: 0
+    m_HumanSkeletonIndexArray:
+    m_HumanSkeletonReverseIndexArray:
+    m_RootMotionBoneIndex: 3
+    m_RootMotionBoneX:
+      t: {x: 0, y: 0, z: 0}
+      q: {x: 0, y: 0, z: 0, w: 1}
+      s: {x: 1, y: 1, z: 1}
+    m_RootMotionSkeleton:
+      data:
+        m_Node:
+        - m_ParentId: -1
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        m_ID: 0000000040069b72
+        m_AxesArray: []
+    m_RootMotionSkeletonPose:
+      data:
+        m_X: []
+    m_RootMotionSkeletonIndexArray: 0000000003000000
+  m_TOS:
+    0:
+    14292952: root_bone/control/Eggman/Eggman Pelvis
+    26838758: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger4/Eggman L Finger41/Eggman L Finger42
+    140988046: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger4/Eggman R Finger41/Eggman R Finger42
+    215408857: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand
+    235363298: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman L Thigh/Eggman L Calf
+    286029247: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman Head
+    297761146: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger0/Eggman R Finger01
+    428115993: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger0/Eggman L Finger01
+    475061091: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger2
+    994518411: Pod
+    1004978870: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger0
+    1015744175: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger4
+    1098981092: root_bone/control/ship_bone
+    1162608132: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger0/Eggman L Finger01/Eggman L Finger02
+    1231428809: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman R Thigh
+    1286944364: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger0/Eggman R Finger01/Eggman R Finger02
+    1289876000: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger1
+    1310934318: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm
+    1345516310: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm
+    1374953435: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm
+    1438871209: Eggmanskin
+    1463622921: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger2/Eggman R Finger21
+    1568591994: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle
+    1594289258: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger2/Eggman L Finger21
+    1679384865: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle
+    1730331253: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger2/Eggman L Finger21/Eggman L Finger22
+    1800924149: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger3
+    1859914269: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger2/Eggman R Finger21/Eggman R Finger22
+    1922762304: root_bone
+    2078251510: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm
+    2111718080: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman L Thigh/Eggman L Calf/Eggman L Foot
+    2122840922: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman L Thigh
+    2237237977: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger1
+    2336095838: root_bone/control
+    2449431923: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger3/Eggman L Finger31
+    2454722309: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger3/Eggman R Finger31/Eggman R Finger32
+    2491433215: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger4/Eggman L Finger41
+    2579803152: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger3/Eggman R Finger31
+    2611928941: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger3/Eggman L Finger31/Eggman L Finger32
+    2629546396: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger4/Eggman R Finger41
+    2733609740: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger3
+    2951751253: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman R Thigh/Eggman R Calf
+    2956536692: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger1/Eggman R Finger11/Eggman R Finger12
+    3045527268: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck
+    3051199263: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman L Thigh/Eggman L Calf/Eggman L Foot/Eggman L Toe0
+    3116884764: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger1/Eggman L Finger11/Eggman L Finger12
+    3243147275: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand
+    3588793242: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger2
+    3615308032: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger1/Eggman L Finger11
+    3633133531: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman R Thigh/Eggman R Calf/Eggman R Foot/Eggman R Toe0
+    3675197381: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1
+    3745957987: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman R Clavicle/Eggman R UpperArm/Eggman R Forearm/Eggman R Hand/Eggman R Finger1/Eggman R Finger11
+    3751247991: root_bone/control/Eggman
+    3885577177: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine
+    4066294351: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger0
+    4099169876: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman R Thigh/Eggman R Calf/Eggman R Foot
+    4113792598: root_bone/control/Eggman/Eggman Pelvis/Eggman Spine/Eggman Spine1/Eggman Neck/Eggman L Clavicle/Eggman L UpperArm/Eggman L Forearm/Eggman L Hand/Eggman L Finger4

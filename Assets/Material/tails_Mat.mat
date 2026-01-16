@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: tails_Mat
+  m_Shader: {fileID: 4800000, guid: ce99a1be91168e24d984547b3a6acedb, type: 3}
+  m_ShaderKeywords:
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Diffuse:
+        m_Texture: {fileID: 2800000, guid: 628fd435b9f615847ae0892e5eb91821, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+      _RimI: 0.78571427
+      _RimP: 1.4285715
+      _SpecInt: 0.75000006
+      _SpecPower: 5.410714
+      _specI: 0
+      _specP: 0
+    m_Colors:
+      _Color: {r: 1, g: 0.97565925, b: 0.7794118, a: 1}

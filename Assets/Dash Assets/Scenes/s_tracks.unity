@@ -1,0 +1,976 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!104 &17
+RenderSettings:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientEquatorColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientGroundColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1}
+--- !u!157 &18
+LightmapSettings:
+  serializedVersion: 9
+  m_ObjectHideFlags: 0
+  m_GIWorkflowMode: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_TemporalCoherenceThreshold: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 8
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_TextureWidth: 1024
+    m_TextureHeight: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_FinalGather: 0
+    m_FinalGatherFiltering: 1
+    m_FinalGatherRayCount: 256
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 0
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 500
+    m_PVRBounces: 2
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVRFilteringMode: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 5
+    m_PVRFilteringGaussRadiusAO: 2
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+  m_LightingDataAsset: {fileID: 112000000, guid: 7d177962283a93340a410e58a6bf9c40, type: 2}
+  m_ShadowMaskMode: 2
+--- !u!1 &1
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 9}
+  - component: {fileID: 24}
+  - component: {fileID: 26}
+  - component: {fileID: 25}
+  m_Layer: 0
+  m_Name: TrackSpeedDescriptor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &2
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 10}
+  - component: {fileID: 27}
+  m_Layer: 0
+  m_Name: ScenicGenerator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &3
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 11}
+  - component: {fileID: 29}
+  - component: {fileID: 28}
+  - component: {fileID: 21}
+  m_Layer: 0
+  m_Name: EnerbeamTrack
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &4
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 12}
+  - component: {fileID: 31}
+  - component: {fileID: 30}
+  - component: {fileID: 22}
+  m_Layer: 0
+  m_Name: MainTrack
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &5
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 13}
+  - component: {fileID: 33}
+  - component: {fileID: 32}
+  - component: {fileID: 23}
+  m_Layer: 0
+  m_Name: RailsTrack
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &6
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 14}
+  - component: {fileID: 19}
+  m_Layer: 0
+  m_Name: Object Pool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &7
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 15}
+  - component: {fileID: 36}
+  - component: {fileID: 35}
+  - component: {fileID: 34}
+  m_Layer: 0
+  m_Name: TracksManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &8
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Component:
+  - component: {fileID: 16}
+  - component: {fileID: 20}
+  m_Layer: 0
+  m_Name: Track Pool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 15}
+  m_RootOrder: 6
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &10
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 15}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &11
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 15}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &12
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 15}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &13
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 15}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &14
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 15}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &15
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 12}
+  - {fileID: 13}
+  - {fileID: 11}
+  - {fileID: 16}
+  - {fileID: 14}
+  - {fileID: 10}
+  - {fileID: 9}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!4 &16
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 15}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &19
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 6}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fb1f12d2f3a5cf94979d426958e271a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_poolProperties:
+  - m_poolName: spring
+    m_poolSource: 0
+    m_resourceName: Spring
+    m_prefab: {fileID: 1490496215720846, guid: e84617fd7dc67974bac48b68f98a07c7, type: 2}
+    m_initialSize: 5
+    m_maximumSize: 5
+    m_behaviour: 36
+    m_cullSize: 5
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: reference
+    m_poolSource: 0
+    m_resourceName: Reference
+    m_prefab: {fileID: 1302246606083323, guid: 5ef3592e6d7712649a6e87b8042e7098, type: 2}
+    m_initialSize: 50
+    m_maximumSize: 60
+    m_behaviour: 36
+    m_cullSize: 60
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: dashpad
+    m_poolSource: 0
+    m_resourceName: Dashpad
+    m_prefab: {fileID: 1115670495562605, guid: 1ecc4d49787cf0e4e93e72ab970301ef, type: 2}
+    m_initialSize: 10
+    m_maximumSize: 20
+    m_behaviour: 36
+    m_cullSize: 15
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: ring streak
+    m_poolSource: 0
+    m_resourceName: Ring Streak
+    m_prefab: {fileID: 1152827949555597, guid: e8529598841865048be3ad49c4e2708b, type: 2}
+    m_initialSize: 25
+    m_maximumSize: 30
+    m_behaviour: 36
+    m_cullSize: 30
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: powerup
+    m_poolSource: 0
+    m_resourceName: PowerUp
+    m_prefab: {fileID: 1179701741351405, guid: 2f060f7fa72435c409bfe70c84b88536, type: 2}
+    m_initialSize: 5
+    m_maximumSize: 5
+    m_behaviour: 36
+    m_cullSize: 5
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: enemybee
+    m_poolSource: 0
+    m_resourceName: EnemyBee
+    m_prefab: {fileID: 1217840153923138, guid: 00af95c22b4091149a38c7df51dd4d76, type: 2}
+    m_initialSize: 10
+    m_maximumSize: 30
+    m_behaviour: 36
+    m_cullSize: 15
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: enemycrab
+    m_poolSource: 0
+    m_resourceName: EnemyCrab
+    m_prefab: {fileID: 1898387069018780, guid: f14e4ff600d3dfa439b0c8b9f37e51ad, type: 2}
+    m_initialSize: 10
+    m_maximumSize: 330
+    m_behaviour: 36
+    m_cullSize: 15
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: enemymotobug
+    m_poolSource: 0
+    m_resourceName: EnemyMotoBug
+    m_prefab: {fileID: 1829143626287696, guid: 294b7b65c2c34674796784cc6b8e78cc, type: 2}
+    m_initialSize: 10
+    m_maximumSize: 30
+    m_behaviour: 36
+    m_cullSize: 15
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: overlaytrigger
+    m_poolSource: 0
+    m_resourceName: OverlayTrigger
+    m_prefab: {fileID: 1594131656612101, guid: 22148982de861eb46a7ed1d0d017c394, type: 2}
+    m_initialSize: 1
+    m_maximumSize: 10
+    m_behaviour: 36
+    m_cullSize: 1
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: rewindcheckpoint
+    m_poolSource: 0
+    m_resourceName: RewindCheckpoint
+    m_prefab: {fileID: 1784042532725810, guid: a4fb016ea38507449b14b3f2895e3455, type: 2}
+    m_initialSize: 1
+    m_maximumSize: 10
+    m_behaviour: 36
+    m_cullSize: 1
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: objecthoop
+    m_poolSource: 0
+    m_resourceName: ObjectHoop
+    m_prefab: {fileID: 1206342929271742, guid: b9e1543b530d40f4cb4ea58f51179490, type: 2}
+    m_initialSize: 10
+    m_maximumSize: 30
+    m_behaviour: 36
+    m_cullSize: 15
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: splitter
+    m_poolSource: 0
+    m_resourceName: Splitter
+    m_prefab: {fileID: 1264744340667207, guid: adb80f6aa4acf0d46adb0f0320aba449, type: 2}
+    m_initialSize: 1
+    m_maximumSize: 1
+    m_behaviour: 36
+    m_cullSize: 1
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: slowdowncheckpoint
+    m_poolSource: 0
+    m_resourceName: SlowdownCheckpoint
+    m_prefab: {fileID: 1089905426936210, guid: 61297c597603a6d448b1ccabdefba4a1, type: 2}
+    m_initialSize: 1
+    m_maximumSize: 10
+    m_behaviour: 36
+    m_cullSize: 1
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: enemybeewithattack
+    m_poolSource: 0
+    m_resourceName: EnemyBeeWithAttack
+    m_prefab: {fileID: 1226553390627844, guid: b317127dda30aec43839c69055caac61, type: 2}
+    m_initialSize: 10
+    m_maximumSize: 30
+    m_behaviour: 36
+    m_cullSize: 15
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: bossmine
+    m_poolSource: 0
+    m_resourceName:
+    m_prefab: {fileID: 1182696939169961, guid: e002c27ef884a314eac82ce608354a09, type: 2}
+    m_initialSize: 10
+    m_maximumSize: 10
+    m_behaviour: 36
+    m_cullSize: 30
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  m_initialisationPoint: 0
+--- !u!114 &20
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 8}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fb1f12d2f3a5cf94979d426958e271a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_poolProperties:
+  - m_poolName: pooledsegment
+    m_poolSource: 0
+    m_resourceName:
+    m_prefab: {fileID: 1064737481608708, guid: ebd971a66120d104f9ef7e348b80291c, type: 2}
+    m_initialSize: 18
+    m_maximumSize: 32
+    m_behaviour: 36
+    m_cullSize: 20
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  - m_poolName: pooledsection
+    m_poolSource: 0
+    m_resourceName:
+    m_prefab: {fileID: 1317542659512682, guid: dc0a2b2e74f08c9448ee28cf54adbddd, type: 2}
+    m_initialSize: 9
+    m_maximumSize: 10
+    m_behaviour: 36
+    m_cullSize: 10
+    m_cullDelay: 0
+    m_keepObjectsEnabled: 0
+  m_initialisationPoint: 0
+--- !u!114 &21
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a828447f8d8076c6b9cd1e434252236, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_group: 2
+--- !u!114 &22
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a828447f8d8076c6b9cd1e434252236, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_group: 0
+--- !u!114 &23
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a828447f8d8076c6b9cd1e434252236, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_group: 3
+--- !u!114 &24
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb3e62546bd22cb30c8ef650c47eb966, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_overrideLevel: -1
+  m_speeds:
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 23.5
+    m_MaxSpeed: 23.5
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 9.685743E-05
+        inSlope: 1.0000002
+        outSlope: 1.0000002
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1.000097
+        inSlope: 1.0000002
+        outSlope: 1.0000002
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 23.5
+    m_MaxSpeed: 24.1
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 24.1
+    m_MaxSpeed: 24.8
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 24.8
+    m_MaxSpeed: 25.6
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 25.6
+    m_MaxSpeed: 26.5
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 26.5
+    m_MaxSpeed: 27.5
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 27.5
+    m_MaxSpeed: 28.5
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 28.5
+    m_MaxSpeed: 28.5
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 28.5
+    m_MaxSpeed: 28.5
+    m_Duration: 25
+  - m_ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_minSpeed: 28.5
+    m_MaxSpeed: 38.5
+    m_Duration: 150
+--- !u!114 &25
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f581aeaeda723e2dad717cc78928893, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_propertiesToExpose: []
+  m_objectIdentifier: TrackSpeedDescriptor
+--- !u!114 &26
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c2f4201a101cadee00c29d5b7b085a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_speedDescriptor: {fileID: 24}
+--- !u!114 &27
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b51aaefe37efc38a919e0544f824863, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &28
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36f7dba3e486540e3bdcc7c0346f0288, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &29
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 3}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 227352d90c5d34884ed6b202e24b3ec0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_sections: []
+  m_segments: []
+  m_trackType: 2
+  m_startDecorator: {fileID: 1541325475741005, guid: 4edc743e4059a8f4781590e1b3c845f1, type: 2}
+  m_endDecorator: {fileID: 1896087806826130, guid: 761675fbf61a0d34592c79c6606ca7cd, type: 2}
+--- !u!114 &30
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36f7dba3e486540e3bdcc7c0346f0288, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &31
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 4}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 227352d90c5d34884ed6b202e24b3ec0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_sections: []
+  m_segments: []
+  m_trackType: 0
+  m_startDecorator: {fileID: 0}
+  m_endDecorator: {fileID: 0}
+--- !u!114 &32
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36f7dba3e486540e3bdcc7c0346f0288, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &33
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 227352d90c5d34884ed6b202e24b3ec0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_sections: []
+  m_segments: []
+  m_trackType: 1
+  m_startDecorator: {fileID: 1973719751112370, guid: 6e2af41939deda147838fcdd0b83c32b, type: 2}
+  m_endDecorator: {fileID: 1220200728990626, guid: 31926f02214cf674db953eb8262f8b1c, type: 2}
+--- !u!114 &34
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f581aeaeda723e2dad717cc78928893, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_propertiesToExpose: []
+  m_objectIdentifier: TracksManager
+--- !u!114 &35
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ba091f5d5ac27b01610250b81f4c2e8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_pooledObstacle: {fileID: 114204448630362146, guid: 1fe852ce8af67644483f93b341e05f57, type: 2}
+  m_trackPools: {fileID: 20}
+  m_objectPools: {fileID: 19}
+  m_speedDescriptor: {fileID: 24}
+--- !u!114 &36
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 7}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f707caf2b8e01abdef41a0b10d6622a6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_debugAutoRunResetDiffAndAutoSelectChar: 0
+  m_minTimeBeforeJuntcions: 28
+  m_maxTimeBeforeJuntcions: 30
+  m_maxJunctionsBeforeForceChangeZone: 1000000
+  m_minTimeBeforeGroundRails: 12
+  m_maxTimeBeforeGroundRails: 14
+  m_tunnelSection: {fileID: 114914911047548494, guid: 28635d8daeb4f28439731009b83cbcaa, type: 2}
+  m_startSection: {fileID: 114900812100717960, guid: 572651ab09b9e2a47964579d5fb1f0e6, type: 2}
+  m_FTUESection: {fileID: 114340681231997130, guid: b7d414906fd4fce47abfdc5dae8ce8e5, type: 2}
+  m_junctionFTUESection: {fileID: 114743337471481357, guid: e04a23a42ad45794ea58f9b10bfb0079, type: 2}
+  m_KnucklesTutorial: {fileID: 114902144736756860, guid: 11670e0ed464af64e90fde3a469a9993, type: 2}
+  m_shadowTutorial: {fileID: 114441180202749029, guid: f289fecff04c6c944989811fcc994b14, type: 2}
+  m_bossTutorial: {fileID: 114560972868495621, guid: 14c7f3a83df7d7349ada910681513f3e, type: 2}
+  m_tracks:
+  - {fileID: 31}
+  - {fileID: 33}
+  - {fileID: 29}
+  m_scenicTrack: []
+  m_numSegmentsVisible: 080000000800000008000000
+  m_numSegmentsVisibleInTunnel: 4
+  m_segmentRatioToDespawnPrevious: 0.25
+  m_enerbeamHeightAboveGround: 40
+  m_enerbeamSafeLandingBefore: 10
+  m_enerbeamSafeLandingAfter: 75
+  m_railsSafeLandingBefore: 10
+  m_railsSafeLandingAfter: 75
+  m_trackGenerators:
+  - {fileID: 30}
+  - {fileID: 32}
+  - {fileID: 28}
+  m_scenicGenerator: {fileID: 27}
+  m_debugQuickJunctions: 0
+  m_relativePointToSpawnRails: {x: 0, y: 35, z: 22.5}
+  m_timeAfterMaxDifficultyBeforeReset: 30
